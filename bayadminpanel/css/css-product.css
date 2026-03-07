@@ -1,0 +1,551 @@
+/* Product Page Specific Styles */
+
+/* Summernote Editor Customization */
+.note-editor {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.note-editor.note-frame {
+    border-color: #e2e8f0;
+}
+
+.note-editor.note-frame .note-editing-area .note-editable {
+    background-color: #ffffff;
+    color: #334155;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.note-editor .note-toolbar {
+    background-color: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 0.75rem;
+}
+
+.note-editor .note-btn-group .note-btn {
+    background-color: transparent;
+    border: 1px solid transparent;
+    color: #64748b;
+    padding: 0.375rem 0.75rem;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.note-editor .note-btn-group .note-btn:hover {
+    background-color: #ffffff;
+    border-color: #cbd5e1;
+    color: #334155;
+}
+
+.note-editor .note-btn-group .note-btn.active {
+    background-color: #6366f1;
+    border-color: #6366f1;
+    color: #ffffff;
+}
+
+.note-editor.note-frame.focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 0.2rem rgba(99, 102, 241, 0.1);
+}
+
+.note-placeholder {
+    color: #94a3b8;
+    font-style: italic;
+}
+
+.note-popover .popover-content {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Summernote Modal */
+.note-modal .modal-content {
+    border-radius: 8px;
+}
+
+.note-modal .modal-header {
+    background-color: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+
+/* Thumbnail Upload Area */
+.thumbnail-upload-area {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    height: 400px;
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+    background-color: #f8fafc;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.thumbnail-upload-area:hover {
+    border-color: #6366f1;
+    background-color: #f0f4ff;
+}
+
+.upload-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-align: center;
+    padding: 2rem;
+    color: #64748b;
+}
+
+.upload-placeholder i {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #94a3b8;
+}
+
+.thumbnail-preview {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+}
+
+.btn-remove-image {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(239, 68, 68, 0.9);
+    color: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    z-index: 10;
+}
+
+.btn-remove-image:hover {
+    background: #dc2626;
+    transform: scale(1.1);
+}
+
+/* Gallery Upload Area */
+.gallery-upload-area {
+    width: 100%;
+    min-height: 200px;
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+    background-color: #f8fafc;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.gallery-upload-area:hover {
+    border-color: #6366f1;
+    background-color: #f0f4ff;
+}
+
+.gallery-upload-area .upload-placeholder {
+    min-height: 200px;
+}
+
+/* Gallery Preview */
+.gallery-preview {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+}
+
+.gallery-item {
+    position: relative;
+    aspect-ratio: 1;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid #e2e8f0;
+    transition: all 0.2s ease;
+}
+
+.gallery-item:hover {
+    border-color: #6366f1;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.2);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+}
+
+.gallery-item .btn-remove-image {
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.gallery-item:hover .btn-remove-image {
+    opacity: 1;
+}
+
+.gallery-item-order {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: rgba(99, 102, 241, 0.9);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+/* Product Variations */
+.variation-item {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+    background-color: #fefefe;
+    transition: all 0.2s ease;
+}
+
+.variation-item:hover {
+    border-color: #cbd5e1;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.variation-header {
+    display: flex;
+    justify-content: between;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.variation-title {
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 1rem;
+}
+
+.variation-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.btn-variation-action {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+    border: none;
+    background: transparent;
+    color: #64748b;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-variation-action:hover {
+    color: #334155;
+}
+
+.btn-variation-remove {
+    color: #ef4444;
+}
+
+.btn-variation-remove:hover {
+    color: #dc2626;
+}
+
+.variation-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+/* Variation Image Upload */
+.variation-image-upload {
+    position: relative;
+    width: 100%;
+    max-width: 250px;
+    height: 250px;
+    border: 2px dashed #cbd5e1;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.variation-image-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    background-color: #f8fafc;
+    cursor: pointer;
+    padding: 1rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.variation-image-placeholder:hover {
+    background-color: #f0f4ff;
+    border-color: #6366f1;
+}
+
+.variation-image-placeholder i {
+    font-size: 2rem;
+    color: #94a3b8;
+    margin-bottom: 0.75rem;
+}
+
+.variation-image-placeholder p {
+    font-size: 0.875rem;
+    color: #64748b;
+    font-weight: 500;
+}
+
+.variation-image-placeholder small {
+    font-size: 0.75rem;
+}
+
+.variation-image-preview {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.variation-image-preview img {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+    object-fit: cover;
+}
+
+.btn-remove-variation-image {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: rgba(239, 68, 68, 0.9);
+    color: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    opacity: 0;
+}
+
+.variation-image-preview:hover .btn-remove-variation-image {
+    opacity: 1;
+}
+
+.btn-remove-variation-image:hover {
+    background: #dc2626;
+    transform: scale(1.1);
+}
+
+/* SEO Preview */
+.seo-preview {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #e2e8f0;
+}
+
+.seo-preview-box {
+    padding: 1rem;
+    background-color: #f8fafc;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.seo-preview-title {
+    color: #1e40af;
+    font-size: 1.125rem;
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.seo-preview-title:hover {
+    text-decoration: underline;
+}
+
+.seo-preview-url {
+    color: #059669;
+    font-size: 0.875rem;
+    margin-bottom: 0.5rem;
+}
+
+.seo-preview-desc {
+    color: #475569;
+    font-size: 0.875rem;
+    line-height: 1.5;
+}
+
+/* Category Checkboxes */
+.category-checkboxes {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.category-checkboxes .form-check {
+    padding-left: 0;
+}
+
+.category-checkboxes .form-check-input {
+    margin-right: 0.5rem;
+}
+
+/* Character Counter */
+.text-muted {
+    font-size: 0.875rem;
+}
+
+/* Form Enhancements */
+.form-label {
+    font-weight: 500;
+    color: #334155;
+    margin-bottom: 0.5rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 0.2rem rgba(99, 102, 241, 0.1);
+}
+
+textarea.form-control {
+    resize: vertical;
+}
+
+/* Card Enhancements */
+.card {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.card-header {
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Responsive */
+@media (max-width: 991.98px) {
+    .thumbnail-upload-area {
+        max-width: 100%;
+        height: 300px;
+    }
+
+    .variation-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .gallery-preview {
+        grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+        gap: 0.75rem;
+    }
+
+    .upload-placeholder {
+        padding: 1rem;
+    }
+
+    .upload-placeholder i {
+        font-size: 2rem;
+    }
+
+    .upload-placeholder p {
+        font-size: 0.875rem;
+    }
+}
+
+/* Drag and Drop States */
+.thumbnail-upload-area.dragover,
+.gallery-upload-area.dragover {
+    border-color: #6366f1;
+    background-color: #eef2ff;
+    border-style: solid;
+}
+
+/* Loading States */
+.image-uploading {
+    position: relative;
+}
+
+.image-uploading::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 3rem 1.5rem;
+    color: #94a3b8;
+}
+
+.empty-state i {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    opacity: 0.5;
+}
+
+/* Variation Attributes */
+.variation-attributes {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-top: 0.5rem;
+}
+
+.attribute-badge {
+    padding: 0.25rem 0.75rem;
+    background-color: #f1f5f9;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    color: #475569;
+}
+
+/* Image Upload Info */
+.upload-info {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem;
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 6px;
+    margin-top: 1rem;
+    font-size: 0.875rem;
+    color: #1e40af;
+}
+
+.upload-info i {
+    color: #3b82f6;
+}

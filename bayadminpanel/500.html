@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bay Admin Panel - Modern Bootstrap 5 Dashboard">
+    <title>500 - Internal Server Error | Bay Admin Panel</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect rx='20' width='100' height='100' fill='%236366f1'/><text x='50' y='67' font-size='50' text-anchor='middle' fill='white' font-family='system-ui' font-weight='bold'>B</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Ubuntu:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome 6 (Free) -->
+    <link rel="stylesheet" href="vendor/fontawesome/all.min.css">
+
+    <!-- Custom Styles -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <!-- Responsive Fixes -->
+    <link href="css/css-responsive.css" rel="stylesheet">
+
+</head>
+<body>
+    <div class="admin-wrapper">
+<!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-brand">
+                <div class="logo-icon">B</div>
+                <span class="logo-text">Bay</span>
+            </div>
+
+            <nav class="sidebar-menu">
+                <div class="menu-label"><span>Main Menu</span></div>
+
+
+                <div class="menu-item">
+                    <a href="#dashboardMenu" class="menu-link @@activeDashboardMenu" data-bs-toggle="collapse">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-house-circle-check"></i>
+                        </span>
+                        <span class="menu-text">Dashboard</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="dashboardMenu">
+                        <a href="index.html" class="menu-link @@activeDashboard">Main Dashboard</a>
+                        <a href="ecommerce-dashboard.html" class="menu-link @@activeEcommerceDashboard">E-Commerce Dashboard</a>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <a href="#analyticsMenu" class="menu-link @@activeAnalyticsMenu" data-bs-toggle="collapse">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-chart-column"></i>
+                        </span>
+                        <span class="menu-text">Analytics</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="analyticsMenu">
+                        <a href="analytics-overview.html" class="menu-link @@activeAnalyticsOverview">Overview</a>
+                        <a href="analytics-reports.html" class="menu-link @@activeAnalyticsReports">Reports</a>
+                        <a href="analytics-realtime.html" class="menu-link @@activeAnalyticsRealtime">Real-time</a>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <a href="ecommerce-dashboard.html" class="menu-link @@activeEcommerceDashboard">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-store"></i>
+                        </span>
+                        <span class="menu-text">E-Commerce Dashboard</span>
+                        <span class="badge bg-primary">New</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="#ecommerceMenu" class="menu-link @@activeEcommerceMenu" data-bs-toggle="collapse">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </span>
+                        <span class="menu-text">E-Commerce</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="ecommerceMenu">
+                        <a href="products.html" class="menu-link @@activeProducts">Products</a>
+                        <a href="product-add.html" class="menu-link @@activeProductAdd">Add Product</a>
+                        <a href="e-commerce-orders.html" class="menu-link @@activeOrders">Orders</a>
+                        <a href="e-commerce-customers.html" class="menu-link @@activeCustomers">Customers</a>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <a href="#invoicesMenu" class="menu-link @@activeInvoicesMenu" data-bs-toggle="collapse">
+                        <span class="menu-icon"><i class="fa-solid fa-file-invoice"></i></span>
+                        <span class="menu-text">Invoices</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="invoicesMenu">
+                        <a href="invoice.html" class="menu-link @@activeInvoice">Invoice</a>
+                        <a href="invoice-supershop.html" class="menu-link @@activeSuperShopInvoice">Super Shop Invoice</a>
+                    </div>
+                </div>
+
+                <div class="menu-label"><span>Apps</span></div>
+
+                <div class="menu-item">
+                    <a href="#posMenu" class="menu-link @@activePOSMenu" data-bs-toggle="collapse">
+                        <span class="menu-icon"><i class="fa-solid fa-cash-register"></i></span>
+                        <span class="menu-text">POS System</span>
+                        <span class="badge bg-success">New</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="posMenu">
+                        <a href="pos.html" class="menu-link @@activeRegularPOS">Regular POS</a>
+                        <a href="pos-v2.html" class="menu-link @@activeRegularPOSV2">Regular POS v2 <span class="badge bg-danger ms-1" style="font-size: 0.65rem;">New</span></a>
+                        <a href="super-shop-pos.html" class="menu-link @@activeSuperShopPOS">Super Shop POS</a>
+                        <a href="restaurant-pos.html" class="menu-link @@activeRestaurantPOS">Restaurant POS</a>
+                        <a href="express-pos.html" class="menu-link @@activeExpressPOS">Express POS</a>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <a href="#emailMenu" class="menu-link @@activeEmailMenu" data-bs-toggle="collapse">
+                        <span class="menu-icon"><i class="fa-solid fa-envelope"></i></span>
+                        <span class="menu-text">Email</span>
+                        <span class="badge bg-danger">5</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="emailMenu">
+                        <a href="inbox.html" class="menu-link @@activeInbox">Inbox</a>
+                        <a href="email-compose.html" class="menu-link @@activeEmailCompose">Compose</a>
+                        <a href="email-read.html" class="menu-link @@activeEmailRead">Read Email</a>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <a href="calendar.html" class="menu-link">
+                        <span class="menu-icon"><i class="fa-solid fa-calendar-days"></i></span>
+                        <span class="menu-text">Calendar</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="chat.html" class="menu-link @@activeChat">
+                        <span class="menu-icon"><i class="fa-solid fa-comments"></i></span>
+                        <span class="menu-text">Chat</span>
+                        <span class="badge bg-success">Live</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="tasks.html" class="menu-link">
+                        <span class="menu-icon"><i class="fa-solid fa-list-check"></i></span>
+                        <span class="menu-text">Tasks</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="kanban.html" class="menu-link @@activeKanban">
+                        <span class="menu-icon"><i class="fa-solid fa-columns"></i></span>
+                        <span class="menu-text">Kanban Board</span>
+                        <span class="badge bg-info">New</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="file-manager.html" class="menu-link @@activeFileManager">
+                        <span class="menu-icon"><i class="fa-solid fa-folder-open"></i></span>
+                        <span class="menu-text">File Manager</span>
+                    </a>
+                </div>
+
+                <div class="menu-label"><span>AI Tools</span></div>
+
+                <div class="menu-item">
+                    <a href="#aiToolsMenu" class="menu-link @@activeAIToolsMenu" data-bs-toggle="collapse">
+                        <span class="menu-icon"><i class="fa-solid fa-brain"></i></span>
+                        <span class="menu-text">AI Tools</span>
+                        <span class="badge bg-gradient-primary">AI</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="aiToolsMenu">
+                        <a href="ai-code-generator.html" class="menu-link @@activeAICodeGenerator">Code Generator</a>
+                        <a href="ai-image-generator.html" class="menu-link @@activeAIImageGenerator">Image Generator</a>
+                        <a href="ai-video-generator.html" class="menu-link @@activeAIVideoGenerator">Video Generator</a>
+                        <a href="ai-pdf-summarizer.html" class="menu-link @@activeAIPDFSummarizer">PDF Summarizer</a>
+                        <a href="ai-article-generator.html" class="menu-link @@activeAIArticleGenerator">Article Generator <span class="badge bg-success ms-1" style="font-size: 0.65rem;">Multi-Step</span></a>
+                    </div>
+                </div>
+
+                <div class="menu-label"><span>Components</span></div>
+
+                <div class="menu-item">
+                    <a href="ui.html" class="menu-link @@activeUI">
+                        <span class="menu-icon"><i class="fa-solid fa-layer-group"></i></span>
+                        <span class="menu-text">UI Elements</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="table.html" class="menu-link @@activeTable">
+                        <span class="menu-icon"><i class="fa-solid fa-table"></i></span>
+                        <span class="menu-text">Tables</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="forms.html" class="menu-link @@activeForms">
+                        <span class="menu-icon"><i class="fa-solid fa-square-check"></i></span>
+                        <span class="menu-text">Forms</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="widgets.html" class="menu-link @@activeWidgets">
+                        <span class="menu-icon"><i class="fa-solid fa-cubes"></i></span>
+                        <span class="menu-text">Widgets</span>
+                    </a>
+                </div>
+
+                <div class="menu-label"><span>Documentation</span></div>
+
+                <div class="menu-item">
+                    <a href="knowledge-base.html" class="menu-link @@activeKnowledgeBase">
+                        <span class="menu-icon"><i class="fa-solid fa-book"></i></span>
+                        <span class="menu-text">Knowledge Base</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="faq.html" class="menu-link @@activeFAQ">
+                        <span class="menu-icon"><i class="fa-solid fa-circle-question"></i></span>
+                        <span class="menu-text">FAQ</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="pricing.html" class="menu-link @@activePricing">
+                        <span class="menu-icon"><i class="fa-solid fa-tags"></i></span>
+                        <span class="menu-text">Pricing Plans</span>
+                    </a>
+                </div>
+
+                <div class="menu-label"><span>Authentication</span></div>
+
+                <div class="menu-item">
+                    <a href="#authMenu" class="menu-link" data-bs-toggle="collapse">
+                        <span class="menu-icon"><i class="fa-solid fa-shield-halved"></i></span>
+                        <span class="menu-text">Auth Pages</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="authMenu">
+                        <a href="sign-in.html" class="menu-link">Sign In</a>
+                        <a href="sign-up.html" class="menu-link">Sign Up</a>
+                        <a href="forgot-password.html" class="menu-link">Forgot Password</a>
+                        <a href="reset-password.html" class="menu-link">Reset Password</a>
+                        <a href="two-step-verification.html" class="menu-link">2FA Verification</a>
+                    </div>
+                </div>
+
+                <div class="menu-label"><span>User Management</span></div>
+
+                <div class="menu-item">
+                    <a href="#userManagementMenu" class="menu-link @@activeUserManagementMenu" data-bs-toggle="collapse">
+                        <span class="menu-icon"><i class="fa-solid fa-users-gear"></i></span>
+                        <span class="menu-text">User Management</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="userManagementMenu">
+                        <a href="users.html" class="menu-link @@activeUsers">All Users</a>
+                        <a href="user-create.html" class="menu-link @@activeUserCreate">Add User</a>
+                        <a href="roles.html" class="menu-link @@activeRoles">All Roles</a>
+                        <a href="role-create.html" class="menu-link @@activeRoleCreate">Create Role</a>
+                        <a href="role-permissions.html" class="menu-link @@activePermissions">Permissions Matrix</a>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <a href="#ticketMenu" class="menu-link @@activeTicketMenu" data-bs-toggle="collapse">
+                        <span class="menu-icon"><i class="fa-solid fa-ticket"></i></span>
+                        <span class="menu-text">Ticket Management</span>
+                        <span class="badge bg-warning">12</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="ticketMenu">
+                        <a href="tickets.html" class="menu-link @@activeTickets">All Tickets</a>
+                        <a href="ticket-create.html" class="menu-link @@activeTicketCreate">Create Ticket</a>
+                    </div>
+                </div>
+
+                <div class="menu-label"><span>Pages</span></div>
+
+                <div class="menu-item">
+                    <a href="profile.html" class="menu-link @@activeProfile">
+                        <span class="menu-icon"><i class="fa-solid fa-user"></i></span>
+                        <span class="menu-text">Profile</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="notifications.html" class="menu-link @@activeNotifications">
+                        <span class="menu-icon"><i class="fa-solid fa-bell"></i></span>
+                        <span class="menu-text">Notifications</span>
+                        <span class="badge bg-danger">12</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="activity-log.html" class="menu-link @@activeActivityLog">
+                        <span class="menu-icon"><i class="fa-solid fa-clock-rotate-left"></i></span>
+                        <span class="menu-text">Activity Log</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="#errorPagesMenu" class="menu-link" data-bs-toggle="collapse">
+                        <span class="menu-icon"><i class="fa-solid fa-triangle-exclamation"></i></span>
+                        <span class="menu-text">Error Pages</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="errorPagesMenu">
+                        <a href="401.html" class="menu-link">401 Unauthorized</a>
+                        <a href="404.html" class="menu-link">404 Not Found</a>
+                        <a href="500.html" class="menu-link">500 Server Error</a>
+                        <a href="502.html" class="menu-link">502 Bad Gateway</a>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <a href="blank.html" class="menu-link">
+                        <span class="menu-icon"><i class="fa-solid fa-file"></i></span>
+                        <span class="menu-text">Blank Page</span>
+                    </a>
+                </div>
+
+                <div class="menu-label"><span>Settings</span></div>
+
+                <div class="menu-item">
+                    <a href="#settingsMenu" class="menu-link" data-bs-toggle="collapse">
+                        <span class="menu-icon"><i class="fa-solid fa-gear"></i></span>
+                        <span class="menu-text">Settings</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="settingsMenu">
+                        <a href="general-settings.html" class="menu-link @@activeGeneralSettings">General</a>
+                        <a href="profile-settings.html" class="menu-link @@activeProfileSettings">Profile</a>
+                        <a href="security-settings.html" class="menu-link @@activeSecuritySettings">Security</a>
+                        <a href="notification-settings.html" class="menu-link @@activeNotificationSettings">Notifications</a>
+                        <a href="appearance-settings.html" class="menu-link @@activeAppearanceSettings">Appearance</a>
+                        <a href="privacy-settings.html" class="menu-link @@activePrivacySettings">Privacy</a>
+                        <a href="billing-settings.html" class="menu-link @@activeBillingSettings">Billing</a>
+                        <a href="integrations-settings.html" class="menu-link @@activeIntegrationsSettings">Integrations</a>
+                        <a href="system-settings.html" class="menu-link @@activeSystemSettings">System</a>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <a href="invoice.html" class="menu-link @@activeInvoices">
+                        <span class="menu-icon"><i class="fa-solid fa-file-invoice"></i></span>
+                        <span class="menu-text">Invoices</span>
+                    </a>
+                </div>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="#" class="user-card">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="User" class="user-avatar">
+                    <div class="user-info">
+                        <div class="user-name">Alex Johnson</div>
+                        <div class="user-role">Administrator</div>
+                    </div>
+                </a>
+            </div>
+        </aside>
+
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+        <!-- MAIN CONTENT -->
+        <div class="main-content">
+            <!-- HEADER -->
+            <header class="header">
+                <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+                    <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+
+                <div class="header-search">
+                    <span class="search-icon"><svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+                    <input type="text" class="search-input" id="searchInput" placeholder="Search anything...">
+                    <span class="search-shortcut">⌘K</span>
+                </div>
+
+                <div class="header-actions">
+                    <!-- Language Dropdown -->
+                    <div class="dropdown language-dropdown">
+                        <button class="dropdown-toggle" data-bs-toggle="dropdown">
+                            <img src="https://flagcdn.com/w40/us.png" alt="EN" class="flag-icon">
+                            <span class="lang-text">EN</span>
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item active" href="#"><img src="https://flagcdn.com/w40/us.png" alt="EN" class="flag-icon me-2">English</a></li>
+                            <li><a class="dropdown-item" href="#"><img src="https://flagcdn.com/w40/es.png" alt="ES" class="flag-icon me-2">Español</a></li>
+                            <li><a class="dropdown-item" href="#"><img src="https://flagcdn.com/w40/fr.png" alt="FR" class="flag-icon me-2">Français</a></li>
+                            <li><a class="dropdown-item" href="#"><img src="https://flagcdn.com/w40/de.png" alt="DE" class="flag-icon me-2">Deutsch</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Theme Toggle -->
+                    <button class="header-btn" id="themeToggle" aria-label="Toggle theme">
+                        <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </button>
+
+                    <!-- Notifications -->
+                    <div class="dropdown">
+                        <button class="header-btn" data-bs-toggle="dropdown" aria-label="Notifications">
+                            <i class="fa-regular fa-bell"></i>
+                            <span class="notification-dot"></span>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-end notification-dropdown">
+                            <div class="notification-header">
+                                <h6>Notifications</h6>
+                                <span class="badge bg-primary">4 New</span>
+                            </div>
+                            <div class="notification-list">
+                                <div class="notification-item unread">
+                                    <div class="notification-icon success">
+                                        <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2"/></svg>
+                                    </div>
+                                    <div class="notification-content">
+                                        <div class="title">Order Completed</div>
+                                        <div class="description">Your order #1234 has been delivered</div>
+                                        <div class="time">2 min ago</div>
+                                    </div>
+                                </div>
+                                <div class="notification-item unread">
+                                    <div class="notification-icon info">
+                                        <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" stroke="currentColor" stroke-width="2"/></svg>
+                                    </div>
+                                    <div class="notification-content">
+                                        <div class="title">New User Registered</div>
+                                        <div class="description">Sarah Wilson joined the platform</div>
+                                        <div class="time">15 min ago</div>
+                                    </div>
+                                </div>
+                                <div class="notification-item unread">
+                                    <div class="notification-icon warning">
+                                        <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" stroke="currentColor" stroke-width="2"/></svg>
+                                    </div>
+                                    <div class="notification-content">
+                                        <div class="title">Low Stock Alert</div>
+                                        <div class="description">Product SKU-8892 is running low</div>
+                                        <div class="time">1 hour ago</div>
+                                    </div>
+                                </div>
+                                <div class="notification-item">
+                                    <div class="notification-icon danger">
+                                        <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2"/></svg>
+                                    </div>
+                                    <div class="notification-content">
+                                        <div class="title">Payment Failed</div>
+                                        <div class="description">Transaction #9821 was declined</div>
+                                        <div class="time">2 hours ago</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="notification-footer">
+                                <a href="#">View all notifications</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- User Menu -->
+                    <div class="dropdown user-menu">
+                        <button class="dropdown-toggle" data-bs-toggle="dropdown">
+                            <div class="user-avatar-wrapper">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="User" class="user-avatar">
+                                <span class="status-indicator"></span>
+                            </div>
+                            <div class="user-info">
+                                <div class="user-name">Alex Johnson</div>
+                                <div class="user-role">Admin</div>
+                            </div>
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="#"><svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" stroke="currentColor" stroke-width="2"/></svg> My Profile</a></li>
+                            <li><a class="dropdown-item" href="#"><svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke="currentColor" stroke-width="2"/></svg> Inbox <span class="badge bg-primary ms-auto">3</span></a></li>
+                            <li><a class="dropdown-item" href="#"><svg width="18" height="18" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/><path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" stroke="currentColor" stroke-width="2"/></svg> Settings</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item text-danger" href="#"><svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" stroke="currentColor" stroke-width="2"/></svg> Logout</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </header>
+
+            <!-- CONTENT -->
+            <div class="content-wrapper">
+
+
+<!-- 500 Error Page -->
+<div class="container-fluid p-0">
+    <div class="row mx-auto">
+        <div class="col-12">
+            <div class="text-center py-5">
+                <div class="error-illustration mb-4">
+                    <svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Server Error Icon -->
+                        <circle cx="200" cy="150" r="80" fill="#fee2e2" opacity="0.5"/>
+                        <rect x="160" y="120" width="80" height="80" rx="8" fill="#ef4444"/>
+                        <circle cx="180" cy="145" r="6" fill="#fff"/>
+                        <circle cx="200" cy="145" r="6" fill="#fff"/>
+                        <circle cx="220" cy="145" r="6" fill="#fff"/>
+                        <path d="M170 170 L230 170" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+                        <path d="M175 180 L225 180" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+                        <text x="200" y="250" text-anchor="middle" font-size="60" font-weight="bold" fill="#ef4444">500</text>
+                    </svg>
+                </div>
+
+                <h1 class="display-4 mb-3">Internal Server Error</h1>
+                <p class="lead text-muted mb-4">Oops! Something went wrong on our end.</p>
+                <p class="text-muted mb-4">We're working on fixing this issue. Please try again later.</p>
+
+                <div class="d-flex justify-content-center gap-3 flex-wrap mb-5">
+                    <button class="btn btn-danger" onclick="location.reload()">
+                        <i class="fa-solid fa-rotate me-2"></i>Retry
+                    </button>
+                    <a href="index.html" class="btn btn-outline-primary">
+                        <i class="fa-solid fa-home me-2"></i>Back to Home
+                    </a>
+                    <button class="btn btn-outline-secondary" onclick="window.history.back()">
+                        <i class="fa-solid fa-arrow-left me-2"></i>Go Back
+                    </button>
+                </div>
+
+                <!-- Error Details -->
+                <div class="row justify-content-center">
+                    <div class="col-md-8">
+                        <div class="card">
+                            <div class="card-body">
+                                <h5 class="mb-3">What happened?</h5>
+                                <p class="text-muted mb-4">The server encountered an unexpected condition that prevented it from fulfilling the request.</p>
+
+                                <div class="row g-3">
+                                    <div class="col-md-4">
+                                        <div class="text-center p-3 bg-light rounded">
+                                            <i class="fa-solid fa-clock fa-2x text-primary mb-2"></i>
+                                            <h6>Try Again Later</h6>
+                                            <small class="text-muted">The issue might be temporary</small>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="text-center p-3 bg-light rounded">
+                                            <i class="fa-solid fa-life-ring fa-2x text-success mb-2"></i>
+                                            <h6>Contact Support</h6>
+                                            <small class="text-muted">We're here to help</small>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <div class="text-center p-3 bg-light rounded">
+                                            <i class="fa-solid fa-chart-line fa-2x text-warning mb-2"></i>
+                                            <h6>Check Status</h6>
+                                            <small class="text-muted">View system status</small>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="mt-4 pt-3 border-top">
+                                    <p class="text-muted small mb-2"><strong>Error Reference:</strong> ERR-500-<?php echo time(); ?></p>
+                                    <p class="text-muted small mb-0"><strong>Timestamp:</strong> <span id="errorTime"></span></p>
+                                </div>
+
+                                <div class="mt-4">
+                                    <a href="#" class="btn btn-sm btn-outline-primary me-2">
+                                        <i class="fa-solid fa-bug me-1"></i>Report Issue
+                                    </a>
+                                    <a href="#" class="btn btn-sm btn-outline-secondary">
+                                        <i class="fa-solid fa-circle-info me-1"></i>System Status
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container"></div>
+
+    <script src="vendor/jquery/jquery-3.7.1.min.js"></script>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+
+    <!-- SweetAlert2 -->
+    <script src="vendor/sweetalert2/sweetalert2.all.min.js"></script>
+
+    <!-- Notify.js -->
+    <script src="vendor/notify/notify.min.js"></script>
+
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+
+
+
+
+
+
+<style>
+.error-illustration {
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+.bg-light:hover {
+    background-color: #e2e8f0 !important;
+    transition: all 0.3s ease;
+}
+</style>
+<script>
+document.getElementById('errorTime').textContent = new Date().toLocaleString();
+</script>
+
+</body>
+</html>

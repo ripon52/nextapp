@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bay Admin Panel - Modern Bootstrap 5 Dashboard with Advanced Features">
+    <title>Bay Admin Panel Dashboard - Modern Admin Panel Solution</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+
+    <!-- Bootstrap CSS -->
+    <link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="vendor/fontawesome/all.min.css">
+
+    <!-- Custom Landing Page CSS -->
+    <link href="css/css-landing.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="landing.html">
+                <div class="d-flex align-items-center">
+                    <div class="logo-icon-landing">N</div>
+                    <span class="logo-text-landing">Bay</span>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#demo">Demo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#technology">Technology</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-primary text-white ms-lg-3 px-4" href="index.html">
+                            View Dashboard
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <div class="badge bg-primary bg-opacity-10 text-primary mb-3">
+                            <i class="fa-solid fa-sparkles me-2"></i>Modern Admin Dashboard
+                        </div>
+                        <h1 class="display-3 fw-bold mb-4">
+                            Build Powerful Admin <span class="text-gradient">Interfaces</span> Faster
+                        </h1>
+                        <p class="lead text-muted mb-4">
+                            Bay is a comprehensive Bootstrap 5 admin dashboard with 53+ pages featuring AI Tools,
+                            Project Management (Kanban), File Manager, Activity Tracking, User Management, RBAC,
+                            Multiple POS Systems, and extensive documentation.
+                        </p>
+                        <div class="d-flex flex-wrap gap-3">
+                            <a href="index.html" class="btn btn-primary btn-lg px-4">
+                                <i class="fa-solid fa-rocket me-2"></i>
+                                View Dashboard
+                            </a>
+                            <a href="#features" class="btn btn-outline-primary btn-lg px-4">
+                                <i class="fa-solid fa-info-circle me-2"></i>
+                                Learn More
+                            </a>
+                        </div>
+                        <div class="mt-4 d-flex flex-wrap gap-4 text-muted small">
+                            <div>
+                                <i class="fa-solid fa-check-circle text-success me-2"></i>
+                                Free to Use
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-check-circle text-success me-2"></i>
+                                Bootstrap 5
+                            </div>
+                            <div>
+                                <i class="fa-solid fa-check-circle text-success me-2"></i>
+                                Fully Responsive
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <div class="dashboard-preview">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop"
+                                 alt="Dashboard Preview" class="img-fluid rounded-4 shadow-lg">
+                            <div class="floating-card card-1">
+                                <i class="fa-solid fa-users text-primary"></i>
+                                <div class="ms-2">
+                                    <div class="small text-muted">Total Users</div>
+                                    <div class="fw-bold">2,847</div>
+                                </div>
+                            </div>
+                            <div class="floating-card card-2">
+                                <i class="fa-solid fa-chart-line text-success"></i>
+                                <div class="ms-2">
+                                    <div class="small text-muted">Growth</div>
+                                    <div class="fw-bold text-success">+24%</div>
+                                </div>
+                            </div>
+                            <div class="floating-card card-3">
+                                <i class="fa-solid fa-shield-halved text-warning"></i>
+                                <div class="ms-2">
+                                    <div class="small text-muted">Security</div>
+                                    <div class="fw-bold">100%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3 col-6">
+                    <div class="stat-card text-center">
+                        <div class="stat-number" data-count="53">0</div>
+                        <div class="stat-label">Total Pages</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-card text-center">
+                        <div class="stat-number" data-count="200">0</div>
+                        <div class="stat-label">UI Components</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-card text-center">
+                        <div class="stat-number" data-count="5">0</div>
+                        <div class="stat-label">POS Systems</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-card text-center">
+                        <div class="stat-number" data-count="100">0</div>
+                        <div class="stat-label">Responsive</div>
+                        <small class="text-muted">%</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="text-center mb-5">
+                <div class="badge bg-primary bg-opacity-10 text-primary mb-3">
+                    <i class="fa-solid fa-star me-2"></i>Features
+                </div>
+                <h2 class="display-5 fw-bold mb-3">Everything You Need & More</h2>
+                <p class="lead text-muted">19+ comprehensive features including AI Tools, Project Management, File System, and Complete Documentation</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- Feature 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-primary bg-opacity-10 text-primary">
+                            <i class="fa-solid fa-users-gear"></i>
+                        </div>
+                        <h4>User Management</h4>
+                        <p class="text-muted mb-3">
+                            Complete user management system with CRUD operations, search, filter,
+                            pagination, and CSV export capabilities.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Create, Edit, Delete Users</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Advanced Search & Filters</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Activity Logging</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>CSV Export</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-success bg-opacity-10 text-success">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h4>Role-Based Access Control</h4>
+                        <p class="text-muted mb-3">
+                            Comprehensive RBAC system with custom roles, granular permissions,
+                            and a visual permission matrix.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Custom Role Creation</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>16+ Permissions</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Permission Matrix</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>4 Built-in Roles</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-warning bg-opacity-10 text-warning">
+                            <i class="fa-solid fa-cash-register"></i>
+                        </div>
+                        <h4>Multiple POS Systems</h4>
+                        <p class="text-muted mb-3">
+                            5 different Point of Sale systems for various business types including
+                            retail, restaurant, and express checkout.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Regular POS (v1 & v2)</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Super Shop POS</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Restaurant POS</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Express POS</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-info bg-opacity-10 text-info">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                        <h4>E-Commerce Ready</h4>
+                        <p class="text-muted mb-3">
+                            Complete e-commerce functionality with order management, invoicing,
+                            and product handling.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Order Management</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Invoice Generation</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Product Catalog</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Customer Management</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-danger bg-opacity-10 text-danger">
+                            <i class="fa-solid fa-palette"></i>
+                        </div>
+                        <h4>Beautiful UI Components</h4>
+                        <p class="text-muted mb-3">
+                            150+ pre-built UI components including tables, forms, charts,
+                            and interactive elements.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Tables & Data Grids</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Advanced Forms</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Cards & Widgets</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Charts & Graphs</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-purple bg-opacity-10 text-purple">
+                            <i class="fa-solid fa-mobile"></i>
+                        </div>
+                        <h4>Fully Responsive</h4>
+                        <p class="text-muted mb-3">
+                            Perfect display on all devices from mobile phones to large desktop screens
+                            with optimized layouts.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Mobile Optimized</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Tablet Friendly</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Desktop Enhanced</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Touch Support</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 7 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-teal bg-opacity-10 text-teal">
+                            <i class="fa-solid fa-user-lock"></i>
+                        </div>
+                        <h4>Authentication System</h4>
+                        <p class="text-muted mb-3">
+                            Complete authentication flow with login, registration, password recovery,
+                            and two-factor authentication.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Sign In / Sign Up</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Password Recovery</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>2FA Verification</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Session Management</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 8 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-indigo bg-opacity-10 text-indigo">
+                            <i class="fa-solid fa-circle-half-stroke"></i>
+                        </div>
+                        <h4>Dark Mode Support</h4>
+                        <p class="text-muted mb-3">
+                            Built-in dark mode with smooth transitions and persistent theme
+                            selection using localStorage.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Light Theme</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Dark Theme</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Auto Toggle</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Persistent Settings</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 9 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-orange bg-opacity-10 text-orange">
+                            <i class="fa-solid fa-cog"></i>
+                        </div>
+                        <h4>Advanced Settings</h4>
+                        <p class="text-muted mb-3">
+                            Comprehensive settings module covering general, profile, security,
+                            notifications, and system configuration.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>9 Settings Pages</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Profile Management</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Security Options</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Integrations</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 10 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-gradient-primary bg-opacity-10">
+                            <i class="fa-solid fa-brain text-primary"></i>
+                        </div>
+                        <h4>AI-Powered Tools</h4>
+                        <p class="text-muted mb-3">
+                            Integrated AI capabilities with multi-step workflows for content creation,
+                            code generation, and intelligent document processing.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Code Generation</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Image & Video Generation</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>PDF Summarization</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Article Generator (Multi-Step)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 11 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-cyan bg-opacity-10 text-cyan">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h4>Smart Content Generation</h4>
+                        <p class="text-muted mb-3">
+                            Multi-step AI article generation with intelligent workflow from
+                            title creation to complete content generation.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Title Generation</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Topic Ideation</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Outline Creation</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Full Content Writing</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 12 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-pink bg-opacity-10 text-pink">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h4>AI Code Assistant</h4>
+                        <p class="text-muted mb-3">
+                            Intelligent code generation and optimization tools supporting multiple
+                            programming languages and frameworks.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Multi-Language Support</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Code Optimization</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Bug Detection</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Documentation Gen</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 13 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-info bg-opacity-10 text-info">
+                            <i class="fa-solid fa-folder-open"></i>
+                        </div>
+                        <h4>File Manager</h4>
+                        <p class="text-muted mb-3">
+                            Complete file management system with drag & drop upload, folder organization,
+                            and cloud storage integration.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Drag & Drop Upload</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Folder Management</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>File Sharing</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Storage Analytics</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 14 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-primary bg-opacity-10 text-primary">
+                            <i class="fa-solid fa-columns"></i>
+                        </div>
+                        <h4>Kanban Board</h4>
+                        <p class="text-muted mb-3">
+                            Visual project management with drag-and-drop cards, customizable columns,
+                            and team collaboration features.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Drag & Drop Cards</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Task Management</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Progress Tracking</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Team Assignments</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 15 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-warning bg-opacity-10 text-warning">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                        </div>
+                        <h4>Activity Log</h4>
+                        <p class="text-muted mb-3">
+                            Comprehensive activity tracking with real-time logging, user actions monitoring,
+                            and security event tracking.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Real-time Tracking</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>User Actions Log</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Security Events</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Activity Analytics</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 16 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-danger bg-opacity-10 text-danger">
+                            <i class="fa-solid fa-cubes"></i>
+                        </div>
+                        <h4>Widgets Gallery</h4>
+                        <p class="text-muted mb-3">
+                            Rich collection of reusable widgets including stats cards, progress bars,
+                            charts, and user profile components.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Stats Widgets</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Progress Indicators</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>User Cards</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Custom Components</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 17 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-success bg-opacity-10 text-success">
+                            <i class="fa-solid fa-tags"></i>
+                        </div>
+                        <h4>Pricing Plans</h4>
+                        <p class="text-muted mb-3">
+                            Beautiful pricing tables with 3-tier plans, feature comparison,
+                            and monthly/annual billing options.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>3 Pricing Tiers</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Feature Comparison</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Billing Toggle</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Call-to-Action</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 18 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-secondary bg-opacity-10 text-secondary">
+                            <i class="fa-solid fa-circle-question"></i>
+                        </div>
+                        <h4>FAQ System</h4>
+                        <p class="text-muted mb-3">
+                            Comprehensive FAQ page with searchable questions, categorized content,
+                            and accordion-style answers.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Search Functionality</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Category Cards</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Accordion Q&A</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Support Contact</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Feature 19 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon bg-teal bg-opacity-10 text-teal">
+                            <i class="fa-solid fa-book"></i>
+                        </div>
+                        <h4>Knowledge Base</h4>
+                        <p class="text-muted mb-3">
+                            Complete documentation hub with categorized articles, video tutorials,
+                            and searchable content library.
+                        </p>
+                        <ul class="feature-list">
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Article Categories</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Video Tutorials</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Search System</li>
+                            <li><i class="fa-solid fa-check text-success me-2"></i>Popular Articles</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section class="demo-section" id="demo">
+        <div class="container">
+            <div class="text-center mb-5">
+                <div class="badge bg-primary bg-opacity-10 text-primary mb-3">
+                    <i class="fa-solid fa-desktop me-2"></i>Preview
+                </div>
+                <h2 class="display-5 fw-bold mb-3">See It In Action</h2>
+                <p class="lead text-muted">Explore different sections of the dashboard</p>
+            </div>
+
+            <div class="demo-tabs">
+                <ul class="nav nav-pills justify-content-center mb-5" id="demoTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" data-bs-toggle="pill" data-bs-target="#dashboard" type="button">
+                            <i class="fa-solid fa-gauge-high me-2"></i>Dashboard
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" data-bs-toggle="pill" data-bs-target="#users" type="button">
+                            <i class="fa-solid fa-users me-2"></i>Users
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" data-bs-toggle="pill" data-bs-target="#pos" type="button">
+                            <i class="fa-solid fa-cash-register me-2"></i>POS
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" data-bs-toggle="pill" data-bs-target="#analytics" type="button">
+                            <i class="fa-solid fa-chart-line me-2"></i>Analytics
+                        </button>
+                    </li>
+                </ul>
+
+                <div class="tab-content">
+                    <div class="tab-pane fade show active" id="dashboard" role="tabpanel">
+                        <div class="demo-preview">
+                            <div class="browser-mockup">
+                                <div class="browser-header">
+                                    <div class="browser-dots">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                    <div class="browser-url">nexus-admin.local/index.html</div>
+                                </div>
+                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=800&fit=crop"
+                                     alt="Dashboard Screenshot" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="users" role="tabpanel">
+                        <div class="demo-preview">
+                            <div class="browser-mockup">
+                                <div class="browser-header">
+                                    <div class="browser-dots">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                    <div class="browser-url">nexus-admin.local/users.html</div>
+                                </div>
+                                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&h=800&fit=crop"
+                                     alt="Users Screenshot" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="pos" role="tabpanel">
+                        <div class="demo-preview">
+                            <div class="browser-mockup">
+                                <div class="browser-header">
+                                    <div class="browser-dots">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                    <div class="browser-url">nexus-admin.local/pos.html</div>
+                                </div>
+                                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200&h=800&fit=crop"
+                                     alt="POS Screenshot" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="analytics" role="tabpanel">
+                        <div class="demo-preview">
+                            <div class="browser-mockup">
+                                <div class="browser-header">
+                                    <div class="browser-dots">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </div>
+                                    <div class="browser-url">nexus-admin.local/analytics.html</div>
+                                </div>
+                                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&h=800&fit=crop"
+                                     alt="Analytics Screenshot" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="technology-section" id="technology">
+        <div class="container">
+            <div class="text-center mb-5">
+                <div class="badge bg-primary bg-opacity-10 text-primary mb-3">
+                    <i class="fa-solid fa-code me-2"></i>Technology
+                </div>
+                <h2 class="display-5 fw-bold mb-3">Built With Modern Stack</h2>
+                <p class="lead text-muted">Powered by industry-leading technologies</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="tech-card">
+                        <i class="fa-brands fa-bootstrap"></i>
+                        <h6>Bootstrap 5.3</h6>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="tech-card">
+                        <i class="fa-brands fa-js"></i>
+                        <h6>Vanilla JavaScript</h6>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="tech-card">
+                        <i class="fa-brands fa-css3-alt"></i>
+                        <h6>Modern CSS3</h6>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="tech-card">
+                        <i class="fa-brands fa-html5"></i>
+                        <h6>Semantic HTML5</h6>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="tech-card">
+                        <i class="fa-brands fa-gulp"></i>
+                        <h6>Gulp Build</h6>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="tech-card">
+                        <i class="fa-brands fa-npm"></i>
+                        <h6>NPM Packages</h6>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="tech-card">
+                        <i class="fa-solid fa-database"></i>
+                        <h6>localStorage</h6>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-6">
+                    <div class="tech-card">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                        <h6>Responsive Design</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <div class="row align-items-center">
+                    <div class="col-lg-8">
+                        <h2 class="h1 fw-bold mb-3">Ready to Get Started?</h2>
+                        <p class="lead mb-0">
+                            Start building your next admin dashboard with Bay today.
+                        </p>
+                    </div>
+                    <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+                        <a href="index.html" class="btn btn-light btn-lg px-5">
+                            <i class="fa-solid fa-rocket me-2"></i>
+                            View Dashboard
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="logo-icon-landing">N</div>
+                        <span class="logo-text-landing">Bay</span>
+                    </div>
+                    <p class="text-white">
+                        A modern, feature-rich Bootstrap 5 admin dashboard template
+                        for building powerful web applications.
+                    </p>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h6 class="fw-bold mb-3">Dashboard</h6>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Main Dashboard</a></li>
+                        <li><a href="users.html">Users</a></li>
+                        <li><a href="roles.html">Roles</a></li>
+                        <li><a href="pos.html">POS System</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h6 class="fw-bold mb-3">Features</h6>
+                    <ul class="footer-links">
+                        <li><a href="e-commerce-orders.html">E-Commerce</a></li>
+                        <li><a href="chat.html">Chat</a></li>
+                        <li><a href="table.html">Tables</a></li>
+                        <li><a href="forms.html">Forms</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h6 class="fw-bold mb-3">Pages</h6>
+                    <ul class="footer-links">
+                        <li><a href="sign-in.html">Sign In</a></li>
+                        <li><a href="sign-up.html">Sign Up</a></li>
+                        <li><a href="settings.html">Settings</a></li>
+                        <li><a href="invoice.html">Invoice</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h6 class="fw-bold mb-3">Resources</h6>
+                    <ul class="footer-links">
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#demo">Demo</a></li>
+                        <li><a href="#technology">Technology</a></li>
+                        <li><a href="landing.html">Landing Page</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="text-white small mb-0">
+                        &copy; <script>document.write(new Date().getFullYear())</script> Bay Admin Panel Dashboard. All rights reserved.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-links">
+                        <a href="https://facebook.com/ripon59" class=""><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://github.com/ripon52" ><i class="fa-brands fa-github"></i></a>
+                        <a href="https://twitter.com/silenceripon" ><i class="fa-brands fa-twitter"></i></a>
+                        <a href="https://www.linkedin.com/in/cseripon" ><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom Landing JS -->
+    <script src="js/js-landing.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+===============================================
+BAY ADMIN PANEL - LICENSE
+===============================================
+
+This license is a legal agreement between you (the purchaser) and the author for use of Bay Admin Panel (the "Item"). By purchasing the Item, you agree to be bound by the terms of this license.
+
+LICENSE TYPE: Regular License / Extended License
+(Depending on your purchase from ThemeForest)
+
+REGULAR LICENSE:
+---------------
+Your use of the Item is subject to the terms of the Regular License:
+
+1. You are licensed to use the Item to create one single End Product for yourself or for one client (a "single application"), and the End Product can be distributed for Free.
+
+2. You can create one End Product for a client, transfer that End Product to your client, charge them for your services. The license is then transferred to the client.
+
+3. You can modify or manipulate the Item. You can combine the Item with other works and make a derivative work from it. The resulting works are subject to the terms of this license.
+
+4. This is a 'single application' license, which means you may create one implementation of the Item.
+
+EXTENDED LICENSE:
+-----------------
+If you purchase an Extended License, you are licensed to use the Item to create one single End Product for yourself or for one client (a "single application"), and the End Product may be sold or distributed for free.
+
+WHAT YOU CAN DO:
+---------------
+✓ Use the Item to create an end product for yourself or a client
+✓ Modify or manipulate the Item
+✓ Combine the Item with other works
+✓ Create derivative works from the Item
+✓ Use the Item in a work which is sold (Extended License only)
+
+WHAT YOU CANNOT DO:
+-------------------
+✗ Sell, distribute, or give away the Item as is (source files)
+✗ Re-distribute the Item's source code
+✗ Use the Item in any application allowing an end user to customize or create a digital product
+✗ Use the Item to create multiple end products
+✗ Use the Item in a logo, trademark, or service mark
+✗ Allow the end user to access the Item's source files
+
+ITEM SUPPORT:
+-------------
+Support for this item is provided by the author. Please contact the author through their ThemeForest profile for support requests.
+
+Support includes:
+- Answering questions about the Item's features
+- Assistance with reported bugs and issues
+- Help with included third-party assets
+
+Support does not include:
+- Customization services
+- Installation services
+- Support for third-party plugins or libraries not included
+- Support for issues caused by modifications to the Item
+
+OWNERSHIP:
+----------
+You are granted a license to use the Item. The author retains ownership of the Item. You cannot claim ownership of the Item, whether modified or not.
+
+UPDATES:
+--------
+The author may provide updates, improvements, or modifications to the Item. Updates are provided "as is" and may introduce new features or fix existing issues.
+
+WARRANTY:
+---------
+The Item is provided "as is" without warranty of any kind, either expressed or implied, including, but not limited to, the implied warranties of merchantability and fitness for a particular purpose. The author does not warrant that the functions contained in the Item will meet your requirements or that the operation of the Item will be uninterrupted or error-free.
+
+LIMITATION OF LIABILITY:
+------------------------
+In no event shall the author be liable for any damages (including, without limitation, lost profits, business interruption, or lost information) arising out of the use of or inability to use the Item, even if the author has been advised of the possibility of such damages.
+
+THIRD-PARTY RESOURCES:
+----------------------
+This Item includes third-party resources (fonts, libraries, frameworks) that are subject to their own licenses:
+
+- Bootstrap 5.3.2 (MIT License)
+- Font Awesome 6.5.1 (Font Awesome Free License)
+- Google Fonts - Ubuntu, Ubuntu Mono (Open Font License)
+- SweetAlert2 (MIT License)
+- Chart.js (MIT License)
+- Notify.js (MIT License)
+
+Please refer to the documentation for complete third-party license information.
+
+TERMINATION:
+------------
+This license is effective until terminated. Your rights under this license will terminate automatically without notice if you fail to comply with any term(s) of this license.
+
+GOVERNING LAW:
+--------------
+This license shall be governed by and construed in accordance with the laws of the jurisdiction in which the author resides, without regard to its conflict of law provisions.
+
+===============================================
+For the full ThemeForest license terms, please visit:
+https://themeforest.net/licenses/standard
+https://themeforest.net/licenses/extended
+===============================================
+
+Copyright © 2025 Bay Admin Panel by BaySoft BDX
+All Rights Reserved.
+
+For questions about this license, please contact the author through ThemeForest.
+Author Profile: https://themeforest.net/user/baysoftbdx/portfolio
+Support Email: baysoftbdenvato@gmail.com

@@ -1,0 +1,57 @@
+/* E-Commerce Dashboard Specific Styles */
+
+.product-list .product-item {
+    padding: 1rem 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.product-list .product-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.product-rank {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f1f5f9;
+    border-radius: 50%;
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: #64748b;
+}
+
+.product-image {
+    width: 48px;
+    height: 48px;
+    border-radius: 8px;
+    -o-object-fit: cover;
+    object-fit: cover;
+}
+
+.category-item {
+    padding: 1rem 0;
+}
+
+.category-item:first-child {
+    padding-top: 0;
+}
+
+.category-item:last-child {
+    padding-bottom: 0;
+}
+
+.category-icon {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+}
+
+.animate-fadeInUp {
+    transform: translateY(20px);
+}

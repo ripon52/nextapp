@@ -1,0 +1,328 @@
+/* Email Specific Styles */
+
+/* Email Folders */
+.email-folders {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.email-folder-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.65rem 0.75rem;
+    border-radius: 6px;
+    color: #64748b;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    font-size: 0.925rem;
+}
+
+.email-folder-item:hover {
+    background-color: #f8fafc;
+    color: #334155;
+}
+
+.email-folder-item.active {
+    background-color: #f0f4ff;
+    color: #6366f1;
+    font-weight: 500;
+}
+
+.email-folder-item i {
+    width: 18px;
+    text-align: center;
+    font-size: 0.95rem;
+}
+
+.email-folder-item span {
+    flex-grow: 1;
+}
+
+.email-folder-item .badge {
+    font-size: 0.7rem;
+    padding: 0.2rem 0.5rem;
+}
+
+/* Email Labels */
+.email-labels {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.email-label-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    color: #64748b;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    font-size: 0.875rem;
+}
+
+.email-label-item:hover {
+    background-color: #f8fafc;
+    color: #334155;
+}
+
+.label-color {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+/* Email List */
+.email-list {
+    max-height: calc(100vh - 350px);
+    overflow-y: auto;
+}
+
+.email-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid #f1f5f9;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    color: inherit;
+}
+
+.email-item:hover {
+    background-color: #f8fafc;
+}
+
+.email-item.unread {
+    background-color: #fefefe;
+    font-weight: 500;
+}
+
+.email-item.unread .email-subject {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.email-checkbox {
+    flex-shrink: 0;
+}
+
+.email-star {
+    flex-shrink: 0;
+    color: #cbd5e1;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.email-star:hover,
+.email-star.starred {
+    color: #fbbf24;
+}
+
+.email-sender {
+    flex-shrink: 0;
+    width: 180px;
+    font-weight: 500;
+    color: #334155;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.email-content {
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.email-subject {
+    font-size: 0.925rem;
+    color: #475569;
+    margin-bottom: 0.25rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.email-preview {
+    font-size: 0.825rem;
+    color: #94a3b8;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.email-time {
+    flex-shrink: 0;
+    font-size: 0.8rem;
+    color: #94a3b8;
+    min-width: 80px;
+    text-align: right;
+}
+
+.email-attachment-icon {
+    flex-shrink: 0;
+    color: #94a3b8;
+    font-size: 0.875rem;
+}
+
+.email-labels-inline {
+    display: flex;
+    gap: 0.25rem;
+    flex-shrink: 0;
+}
+
+.email-labels-inline .badge {
+    font-size: 0.65rem;
+    padding: 0.2rem 0.4rem;
+}
+
+/* Email Detail Header */
+.email-detail-header {
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Email Body */
+.email-body {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #475569;
+}
+
+.email-body h5 {
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+    font-size: 1.1rem;
+    color: #1e293b;
+}
+
+.email-body ul {
+    margin-bottom: 1rem;
+}
+
+.email-body p {
+    margin-bottom: 1rem;
+}
+
+/* Attachments */
+.email-attachments {
+    background-color: #f8fafc;
+    padding: 1.25rem;
+    border-radius: 8px;
+}
+
+.attachment-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.attachment-item:hover {
+    border-color: #cbd5e1;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.attachment-icon {
+    flex-shrink: 0;
+    font-size: 1.75rem;
+}
+
+.attachment-info {
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.attachment-name {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #334155;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-bottom: 0.125rem;
+}
+
+.attachment-size {
+    font-size: 0.75rem;
+    color: #94a3b8;
+}
+
+/* Responsive */
+@media (max-width: 991.98px) {
+    .email-sender {
+        width: 120px;
+    }
+
+    .email-time {
+        min-width: 60px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .email-item {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        padding: 0.75rem 1rem;
+    }
+
+    .email-sender {
+        width: auto;
+        flex-grow: 1;
+    }
+
+    .email-content {
+        width: 100%;
+        order: 3;
+    }
+
+    .email-time {
+        order: 2;
+    }
+
+    .email-labels-inline {
+        width: 100%;
+        order: 4;
+    }
+
+    .attachment-item {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .attachment-name {
+        white-space: normal;
+    }
+}
+
+/* Compose Form Enhancements */
+.form-control:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 0.2rem rgba(99, 102, 241, 0.1);
+}
+
+/* Storage Progress */
+.progress {
+    background-color: #f1f5f9;
+}
+
+/* Empty State */
+.email-empty-state {
+    text-align: center;
+    padding: 4rem 2rem;
+    color: #94a3b8;
+}
+
+.email-empty-state i {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    opacity: 0.5;
+}

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two-Step Verification - Bay Admin Panel</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Ubuntu:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="vendor/fontawesome/all.min.css">
+
+    <!-- Custom Styles -->
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/css-auth.css" rel="stylesheet">
+</head>
+<body class="auth-page">
+    <!-- Back Link -->
+    <a href="index.html" class="back-link">
+        <i class="fa-solid fa-arrow-left"></i>
+        Back to dashboard
+    </a>
+
+    <div class="auth-container">
+        <!-- Left Side - Branding -->
+        <div class="auth-branding">
+            <div class="branding-decoration">
+                <div class="decoration-circle circle-1"></div>
+                <div class="decoration-circle circle-2"></div>
+                <div class="decoration-circle circle-3"></div>
+            </div>
+
+            <div class="branding-content">
+                <div class="brand-logo">
+                    <div class="logo-icon-large">N</div>
+                    <h2 class="brand-name">Bay</h2>
+                </div>
+
+                <h1 class="branding-title">Secure Verification</h1>
+                <p class="branding-text">
+                    We've sent a 6-digit verification code to your email. Enter the code below to complete the authentication process.
+                </p>
+
+                <div class="features-list">
+                    <div class="feature-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Enhanced security</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Account protection</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Code expires in 5 min</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side - Form -->
+        <div class="auth-form-section">
+            <div class="auth-form-container">
+                <!-- Header -->
+                <div class="auth-header">
+                    <h1 class="auth-title">Two-Step Verification</h1>
+                    <p class="auth-subtitle">Enter the 6-digit code sent to your email</p>
+                </div>
+
+                <!-- Form -->
+                <form id="twoStepForm" class="auth-form">
+                    <!-- OTP Input -->
+                    <div class="form-group">
+                        <label class="form-label" style="text-align: center; justify-content: center;">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            Verification Code
+                        </label>
+                        <div class="verification-code-inputs">
+                            <input type="text" class="code-input" maxlength="1" pattern="[0-9]" inputmode="numeric" required>
+                            <input type="text" class="code-input" maxlength="1" pattern="[0-9]" inputmode="numeric" required>
+                            <input type="text" class="code-input" maxlength="1" pattern="[0-9]" inputmode="numeric" required>
+                            <input type="text" class="code-input" maxlength="1" pattern="[0-9]" inputmode="numeric" required>
+                            <input type="text" class="code-input" maxlength="1" pattern="[0-9]" inputmode="numeric" required>
+                            <input type="text" class="code-input" maxlength="1" pattern="[0-9]" inputmode="numeric" required>
+                        </div>
+                    </div>
+
+                    <!-- Timer Section -->
+                    <div class="resend-code" style="text-align: center; margin-bottom: 24px;">
+                        Code expires in <strong id="timer" style="color: var(--auth-primary);">5:00</strong>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="btn-auth">
+                        <span>Verify Code</span>
+                        <i class="fa-solid fa-check-circle"></i>
+                    </button>
+                </form>
+
+                <!-- Resend Code -->
+                <div class="resend-code">
+                    Didn't receive the code?
+                    <button type="button" id="resendBtn" style="background: none; border: none; color: var(--auth-primary); font-weight: 600; cursor: pointer; padding: 0; text-decoration: underline;">
+                        Resend code
+                    </button>
+                </div>
+
+                <div class="divider">
+                    <span>Alternative methods</span>
+                </div>
+
+                <!-- Footer Links -->
+                <div class="auth-footer" style="display: flex; flex-direction: column; gap: 8px;">
+                    <a href="#" style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                        Get code via SMS
+                    </a>
+                    <a href="sign-in.html" style="display: flex; align-items: center; justify-content: center; gap: 8px;">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        Back to Sign In
+                    </a>
+                </div>
+            </div>
+
+            <!-- Page Footer -->
+            <div class="auth-page-footer">
+                <p>&copy; 2024 Bay Admin Panel. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/js-auth.js"></script>
+
+    <script>
+        // Auto-focus and auto-advance OTP inputs
+        document.addEventListener('DOMContentLoaded', function() {
+            const inputs = document.querySelectorAll('.code-input');
+
+            inputs.forEach((input, index) => {
+                input.addEventListener('input', function(e) {
+                    if (this.value.length === 1 && index < inputs.length - 1) {
+                        inputs[index + 1].focus();
+                    }
+                });
+
+                input.addEventListener('keydown', function(e) {
+                    if (e.key === 'Backspace' && this.value === '' && index > 0) {
+                        inputs[index - 1].focus();
+                    }
+                });
+
+                // Auto-focus first input
+                if (index === 0) {
+                    input.focus();
+                }
+            });
+
+            // Timer countdown
+            let timeLeft = 300; // 5 minutes in seconds
+            const timerElement = document.getElementById('timer');
+
+            const countdown = setInterval(() => {
+                const minutes = Math.floor(timeLeft / 60);
+                const seconds = timeLeft % 60;
+                timerElement.textContent = `${minutes}:${seconds.toString().padStart(2, '0')}`;
+
+                if (timeLeft <= 0) {
+                    clearInterval(countdown);
+                    timerElement.textContent = 'Expired';
+                    timerElement.style.color = '#ef4444';
+                }
+                timeLeft--;
+            }, 1000);
+        });
+    </script>
+</body>
+</html>

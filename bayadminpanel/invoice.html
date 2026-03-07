@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Invoice</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: #fff; color: #222; margin: 0; padding: 0; }
+        .invoice-container { max-width: 900px; margin: 40px auto; padding: 32px; border: 1px solid #eee; box-shadow: 0 2px 8px rgba(0,0,0,0.04); background: #fff; }
+        .invoice-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 32px; }
+        .invoice-title { font-size: 2rem; font-weight: 600; letter-spacing: 1px; }
+        .invoice-info { text-align: right; font-size: 1rem; }
+        .invoice-section { margin-bottom: 24px; }
+        .invoice-table { width: 100%; border-collapse: collapse; margin-bottom: 24px; }
+        .invoice-table th, .invoice-table td { border: 1px solid #ccc; padding: 10px; font-size: 1rem; }
+        .invoice-table th { background: #f8fafc; text-align: left; }
+        .invoice-table td { text-align: right; }
+        .invoice-table td.item { text-align: left; }
+        .invoice-table tfoot td { font-weight: 600; background: #f8fafc; }
+        .invoice-footer { text-align: right; margin-top: 32px; }
+        .print-btn { background: #6366f1; color: #fff; border: none; padding: 10px 24px; border-radius: 4px; cursor: pointer; font-size: 1rem; }
+        @media print {
+            .print-btn { display: none; }
+            .invoice-container { box-shadow: none; border: none; margin: 0; padding: 20; }
+        }
+    </style>
+</head>
+<body>
+    <div class="invoice-container">
+        <div class="invoice-header">
+            <div>
+                <div class="invoice-title">INVOICE</div>
+                <div style="margin-top:8px; font-size:1rem; color:#6366f1;">Bay Admin Panel</div>
+                <div style="font-size:0.95rem; color:#555;">123 Main Street, City, Country</div>
+                <div style="font-size:0.95rem; color:#555;">Email: admin@nexus.com</div>
+            </div>
+            <div class="invoice-info">
+                <div><strong>Invoice #:</strong> <span id="invoice-number">INV-XXXX</span></div>
+                <div><strong>Date:</strong> <span id="invoice-date"></span></div>
+                <div><strong>Due Date:</strong> <span id="invoice-due"></span></div>
+            </div>
+        </div>
+
+        <div class="invoice-section" style="display:flex; justify-content:space-between;">
+            <div>
+                <strong>Bill To:</strong><br>
+                Customer Name<br>
+                customer@email.com<br>
+                Address Line 1<br>
+                City, Country
+            </div>
+            <div style="text-align:right;">
+                <strong>Bill From:</strong><br>
+                Bay Admin Panel<br>
+                123 Main Street<br>
+                City, Country<br>
+                Email: admin@nexus.com
+            </div>
+        </div>
+
+        <table class="invoice-table">
+            <thead>
+                <tr>
+                    <th style="width:40px;">#</th>
+                    <th class="item">Item</th>
+                    <th style="width:80px;">Qty</th>
+                    <th style="width:120px;">Unit Price</th>
+                    <th style="width:120px;">Total</th>
+                </tr>
+            </thead>
+            <tbody id="invoice-items">
+                <tr>
+                    <td>1</td>
+                    <td class="item">Classic Burger</td>
+                    <td>2</td>
+                    <td>$12.99</td>
+                    <td>$25.98</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td class="item">Cappuccino</td>
+                    <td>1</td>
+                    <td>$4.99</td>
+                    <td>$4.99</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4" style="text-align:right;">Subtotal</td>
+                    <td id="subtotal-amount">$30.97</td>
+                </tr>
+                <tr>
+                    <td colspan="4" style="text-align:right;">Tax (10%)</td>
+                    <td id="tax-amount">$3.10</td>
+                </tr>
+                <tr>
+                    <td colspan="4" style="text-align:right;">Total</td>
+                    <td id="total-amount">$34.07</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <div class="invoice-section" style="margin-top:32px; text-align:center;">
+            <h3 style="font-size:1.1rem; margin-bottom:12px;">Scan QR to visit payment URL</h3>
+            <img id="qr-img" src="" alt="Payment QR code" style="width:220px;height:220px;border:1px solid #ccc;background:#fff;margin-bottom:8px;" />
+            <div style="margin-top:8px;font-size:0.95rem;color:#6366f1;"><a id="qr-link" href="#" target="_blank" style="color:#6366f1;text-decoration:underline;">Payment link</a></div>
+        </div>
+
+        <div class="invoice-footer">
+            <button class="print-btn" onclick="window.print()">Print Invoice</button>
+        </div>
+    </div>
+
+    <script>
+    (function(){
+        // generate random invoice id
+        function genInvoice() {
+            return 'INV-' + Math.random().toString(36).slice(2,10).toUpperCase();
+        }
+        const invoiceId = genInvoice();
+        document.getElementById('invoice-number').textContent = invoiceId;
+
+        // set dates
+        const now = new Date();
+        const due = new Date(now);
+        due.setDate(now.getDate() + 7);
+        function fmt(d){ return d.toLocaleDateString('en-GB', { day:'2-digit', month:'short', year:'numeric' }); }
+        document.getElementById('invoice-date').textContent = fmt(now);
+        document.getElementById('invoice-due').textContent = fmt(due);
+
+        // compute totals from table rows (simple parser)
+        function computeTotals(){
+            const rows = document.querySelectorAll('#invoice-items tr');
+            let subtotal = 0;
+            rows.forEach(r => {
+                const cells = r.querySelectorAll('td');
+                const qty = parseFloat(cells[2].textContent) || 0;
+                const unit = parseFloat(cells[3].textContent.replace(/[^0-9.-]+/g,'')) || 0;
+                subtotal += qty * unit;
+            });
+            const tax = +(subtotal * 0.10).toFixed(2);
+            const total = +(subtotal + tax).toFixed(2);
+            document.getElementById('subtotal-amount').textContent = '$' + subtotal.toFixed(2);
+            document.getElementById('tax-amount').textContent = '$' + tax.toFixed(2);
+            document.getElementById('total-amount').textContent = '$' + total.toFixed(2);
+            return {subtotal, tax, total};
+        }
+        const amounts = computeTotals();
+
+        // create payment URL using invoice id
+        const paymentUrl = 'https://example.com/pay?invoice=' + encodeURIComponent(invoiceId);
+
+        // generate QR code via CDN
+        const qrCdn = 'https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=' + encodeURIComponent(paymentUrl);
+        const qrImg = document.getElementById('qr-img');
+        const qrLink = document.getElementById('qr-link');
+        qrImg.src = qrCdn;
+        qrLink.href = paymentUrl;
+        qrLink.textContent = paymentUrl;
+    })();
+    </script>
+</body>
+</html>

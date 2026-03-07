@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SuperShop POS Invoice</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { font-family: 'monospace', 'Courier New', Courier, monospace; background: #fff; color: #222; margin: 0; padding: 0; }
+        .thermal-invoice { width: 320px; margin: 0 auto; padding: 12px; border: 1px solid #eee; background: #fff; }
+        .thermal-header { text-align: center; margin-bottom: 8px; }
+        .thermal-title { font-size: 1.2rem; font-weight: bold; letter-spacing: 1px; }
+        .thermal-info { font-size: 0.95rem; margin-bottom: 8px; }
+        .thermal-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; margin-bottom: 8px; }
+        .thermal-table th, .thermal-table td { border-bottom: 1px dashed #ccc; padding: 4px 0; }
+        .thermal-table th { text-align: left; font-weight: bold; }
+        .thermal-table td { text-align: right; }
+        .thermal-table td.item { text-align: left; }
+        .thermal-table tfoot td { font-weight: bold; }
+        .thermal-footer { text-align: center; margin-top: 12px; font-size: 0.95rem; }
+
+        @media print {
+            body { background: #fff;  padding: 20px!important; }
+            .thermal-invoice { box-shadow: none; border: none; margin: 0; width: 100%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="thermal-invoice">
+        <div class="thermal-header">
+            <div class="thermal-title">SuperShop POS</div>
+            <div class="thermal-info">123 Market Road, City</div>
+            <div class="thermal-info">Tel: 01234-567890</div>
+            <div class="thermal-info">Invoice #: SS-1001</div>
+            <div class="thermal-info">Date: 09 Dec 2025</div>
+        </div>
+        <table class="thermal-table">
+            <thead>
+                <tr>
+                    <th style="width:40px;">#</th>
+                    <th class="item">Item</th>
+                    <th style="width:40px;">Qty</th>
+                    <th style="width:60px;">Price</th>
+                    <th style="width:60px;">Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td class="item">Rice 5kg</td>
+                    <td>1</td>
+                    <td>350.00</td>
+                    <td>350.00</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td class="item">Milk 1L</td>
+                    <td>2</td>
+                    <td>80.00</td>
+                    <td>160.00</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td class="item">Bread</td>
+                    <td>1</td>
+                    <td>45.00</td>
+                    <td>45.00</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4" style="text-align:right;">Subtotal</td>
+                    <td>555.00</td>
+                </tr>
+                <tr>
+                    <td colspan="4" style="text-align:right;">VAT (5%)</td>
+                    <td>27.75</td>
+                </tr>
+                <tr>
+                    <td colspan="4" style="text-align:right;">Total</td>
+                    <td>582.75</td>
+                </tr>
+                <tr>
+                    <td colspan="4" style="text-align:right;">Paid</td>
+                    <td>600.00</td>
+                </tr>
+                <tr>
+                    <td colspan="4" style="text-align:right;">Change</td>
+                    <td>17.25</td>
+                </tr>
+            </tfoot>
+        </table>
+        <div class="thermal-footer">
+            Thank you for shopping!<br>
+            No return without receipt.
+        </div>
+        <div style="margin-top:16px; text-align:center;">
+            <h3 style="font-size:1rem; margin-bottom:8px;">Scan QR to visit payment URL</h3>
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https://example.com/pay?invoice=SS-1001" alt="Payment QR code" style="width:180px;height:180px;border:1px solid #ccc;background:#fff;margin-bottom:8px;" />
+            <div id="qr-result" style="margin-top:8px; font-size:0.95rem; color:#6366f1;"><a href="https://example.com/pay?invoice=SS-1001" target="_blank" style="color:#6366f1;text-decoration:underline;">https://example.com/pay?invoice=SS-1001</a></div>
+        </div>
+    </div>
+</body>
+</html>

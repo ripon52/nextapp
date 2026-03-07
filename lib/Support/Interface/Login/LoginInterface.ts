@@ -13,6 +13,7 @@ export interface LoginCredentials {
 
 // Auth Response from backend
 export interface AuthResponse {
+  message?: string;
   additional: {
     token: string;
   };

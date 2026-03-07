@@ -1,0 +1,1485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bay Admin Panel - Modern Bootstrap 5 Dashboard">
+    <title>AI Article Generator | Bay Admin Panel</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect rx='20' width='100' height='100' fill='%236366f1'/><text x='50' y='67' font-size='50' text-anchor='middle' fill='white' font-family='system-ui' font-weight='bold'>B</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Ubuntu:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome 6 (Free) -->
+    <link rel="stylesheet" href="vendor/fontawesome/all.min.css">
+
+    <!-- Custom Styles -->
+    <link href="css/style.css" rel="stylesheet">
+
+    <!-- Responsive Fixes -->
+    <link href="css/css-responsive.css" rel="stylesheet">
+
+</head>
+<body>
+    <div class="admin-wrapper">
+
+
+<!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-brand">
+                <div class="logo-icon">B</div>
+                <span class="logo-text">Bay</span>
+            </div>
+
+            <nav class="sidebar-menu">
+                <div class="menu-label"><span>Main Menu</span></div>
+
+
+                <div class="menu-item">
+                    <a href="#dashboardMenu" class="menu-link @@activeDashboardMenu" data-bs-toggle="collapse">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-house-circle-check"></i>
+                        </span>
+                        <span class="menu-text">Dashboard</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="dashboardMenu">
+                        <a href="index.html" class="menu-link @@activeDashboard">Main Dashboard</a>
+                        <a href="ecommerce-dashboard.html" class="menu-link @@activeEcommerceDashboard">E-Commerce Dashboard</a>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <a href="#analyticsMenu" class="menu-link @@activeAnalyticsMenu" data-bs-toggle="collapse">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-chart-column"></i>
+                        </span>
+                        <span class="menu-text">Analytics</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="analyticsMenu">
+                        <a href="analytics-overview.html" class="menu-link @@activeAnalyticsOverview">Overview</a>
+                        <a href="analytics-reports.html" class="menu-link @@activeAnalyticsReports">Reports</a>
+                        <a href="analytics-realtime.html" class="menu-link @@activeAnalyticsRealtime">Real-time</a>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <a href="ecommerce-dashboard.html" class="menu-link @@activeEcommerceDashboard">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-store"></i>
+                        </span>
+                        <span class="menu-text">E-Commerce Dashboard</span>
+                        <span class="badge bg-primary">New</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="#ecommerceMenu" class="menu-link @@activeEcommerceMenu" data-bs-toggle="collapse">
+                        <span class="menu-icon">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </span>
+                        <span class="menu-text">E-Commerce</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="ecommerceMenu">
+                        <a href="products.html" class="menu-link @@activeProducts">Products</a>
+                        <a href="product-add.html" class="menu-link @@activeProductAdd">Add Product</a>
+                        <a href="e-commerce-orders.html" class="menu-link @@activeOrders">Orders</a>
+                        <a href="e-commerce-customers.html" class="menu-link @@activeCustomers">Customers</a>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <a href="#invoicesMenu" class="menu-link @@activeInvoicesMenu" data-bs-toggle="collapse">
+                        <span class="menu-icon"><i class="fa-solid fa-file-invoice"></i></span>
+                        <span class="menu-text">Invoices</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="invoicesMenu">
+                        <a href="invoice.html" class="menu-link @@activeInvoice">Invoice</a>
+                        <a href="invoice-supershop.html" class="menu-link @@activeSuperShopInvoice">Super Shop Invoice</a>
+                    </div>
+                </div>
+
+                <div class="menu-label"><span>Apps</span></div>
+
+                <div class="menu-item">
+                    <a href="#posMenu" class="menu-link @@activePOSMenu" data-bs-toggle="collapse">
+                        <span class="menu-icon"><i class="fa-solid fa-cash-register"></i></span>
+                        <span class="menu-text">POS System</span>
+                        <span class="badge bg-success">New</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="posMenu">
+                        <a href="pos.html" class="menu-link @@activeRegularPOS">Regular POS</a>
+                        <a href="pos-v2.html" class="menu-link @@activeRegularPOSV2">Regular POS v2 <span class="badge bg-danger ms-1" style="font-size: 0.65rem;">New</span></a>
+                        <a href="super-shop-pos.html" class="menu-link @@activeSuperShopPOS">Super Shop POS</a>
+                        <a href="restaurant-pos.html" class="menu-link @@activeRestaurantPOS">Restaurant POS</a>
+                        <a href="express-pos.html" class="menu-link @@activeExpressPOS">Express POS</a>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <a href="#emailMenu" class="menu-link @@activeEmailMenu" data-bs-toggle="collapse">
+                        <span class="menu-icon"><i class="fa-solid fa-envelope"></i></span>
+                        <span class="menu-text">Email</span>
+                        <span class="badge bg-danger">5</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="emailMenu">
+                        <a href="inbox.html" class="menu-link @@activeInbox">Inbox</a>
+                        <a href="email-compose.html" class="menu-link @@activeEmailCompose">Compose</a>
+                        <a href="email-read.html" class="menu-link @@activeEmailRead">Read Email</a>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <a href="calendar.html" class="menu-link">
+                        <span class="menu-icon"><i class="fa-solid fa-calendar-days"></i></span>
+                        <span class="menu-text">Calendar</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="chat.html" class="menu-link @@activeChat">
+                        <span class="menu-icon"><i class="fa-solid fa-comments"></i></span>
+                        <span class="menu-text">Chat</span>
+                        <span class="badge bg-success">Live</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="tasks.html" class="menu-link">
+                        <span class="menu-icon"><i class="fa-solid fa-list-check"></i></span>
+                        <span class="menu-text">Tasks</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="kanban.html" class="menu-link @@activeKanban">
+                        <span class="menu-icon"><i class="fa-solid fa-columns"></i></span>
+                        <span class="menu-text">Kanban Board</span>
+                        <span class="badge bg-info">New</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="file-manager.html" class="menu-link @@activeFileManager">
+                        <span class="menu-icon"><i class="fa-solid fa-folder-open"></i></span>
+                        <span class="menu-text">File Manager</span>
+                    </a>
+                </div>
+
+                <div class="menu-label"><span>AI Tools</span></div>
+
+                <div class="menu-item">
+                    <a href="#aiToolsMenu" class="menu-link show" data-bs-toggle="collapse">
+                        <span class="menu-icon"><i class="fa-solid fa-brain"></i></span>
+                        <span class="menu-text">AI Tools</span>
+                        <span class="badge bg-gradient-primary">AI</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="aiToolsMenu">
+                        <a href="ai-code-generator.html" class="menu-link @@activeAICodeGenerator">Code Generator</a>
+                        <a href="ai-image-generator.html" class="menu-link @@activeAIImageGenerator">Image Generator</a>
+                        <a href="ai-video-generator.html" class="menu-link @@activeAIVideoGenerator">Video Generator</a>
+                        <a href="ai-pdf-summarizer.html" class="menu-link @@activeAIPDFSummarizer">PDF Summarizer</a>
+                        <a href="ai-article-generator.html" class="menu-link active">Article Generator <span class="badge bg-success ms-1" style="font-size: 0.65rem;">Multi-Step</span></a>
+                    </div>
+                </div>
+
+                <div class="menu-label"><span>Components</span></div>
+
+                <div class="menu-item">
+                    <a href="ui.html" class="menu-link @@activeUI">
+                        <span class="menu-icon"><i class="fa-solid fa-layer-group"></i></span>
+                        <span class="menu-text">UI Elements</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="table.html" class="menu-link @@activeTable">
+                        <span class="menu-icon"><i class="fa-solid fa-table"></i></span>
+                        <span class="menu-text">Tables</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="forms.html" class="menu-link @@activeForms">
+                        <span class="menu-icon"><i class="fa-solid fa-square-check"></i></span>
+                        <span class="menu-text">Forms</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="widgets.html" class="menu-link @@activeWidgets">
+                        <span class="menu-icon"><i class="fa-solid fa-cubes"></i></span>
+                        <span class="menu-text">Widgets</span>
+                    </a>
+                </div>
+
+                <div class="menu-label"><span>Documentation</span></div>
+
+                <div class="menu-item">
+                    <a href="knowledge-base.html" class="menu-link @@activeKnowledgeBase">
+                        <span class="menu-icon"><i class="fa-solid fa-book"></i></span>
+                        <span class="menu-text">Knowledge Base</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="faq.html" class="menu-link @@activeFAQ">
+                        <span class="menu-icon"><i class="fa-solid fa-circle-question"></i></span>
+                        <span class="menu-text">FAQ</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="pricing.html" class="menu-link @@activePricing">
+                        <span class="menu-icon"><i class="fa-solid fa-tags"></i></span>
+                        <span class="menu-text">Pricing Plans</span>
+                    </a>
+                </div>
+
+                <div class="menu-label"><span>Authentication</span></div>
+
+                <div class="menu-item">
+                    <a href="#authMenu" class="menu-link" data-bs-toggle="collapse">
+                        <span class="menu-icon"><i class="fa-solid fa-shield-halved"></i></span>
+                        <span class="menu-text">Auth Pages</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="authMenu">
+                        <a href="sign-in.html" class="menu-link">Sign In</a>
+                        <a href="sign-up.html" class="menu-link">Sign Up</a>
+                        <a href="forgot-password.html" class="menu-link">Forgot Password</a>
+                        <a href="reset-password.html" class="menu-link">Reset Password</a>
+                        <a href="two-step-verification.html" class="menu-link">2FA Verification</a>
+                    </div>
+                </div>
+
+                <div class="menu-label"><span>User Management</span></div>
+
+                <div class="menu-item">
+                    <a href="#userManagementMenu" class="menu-link @@activeUserManagementMenu" data-bs-toggle="collapse">
+                        <span class="menu-icon"><i class="fa-solid fa-users-gear"></i></span>
+                        <span class="menu-text">User Management</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="userManagementMenu">
+                        <a href="users.html" class="menu-link @@activeUsers">All Users</a>
+                        <a href="user-create.html" class="menu-link @@activeUserCreate">Add User</a>
+                        <a href="roles.html" class="menu-link @@activeRoles">All Roles</a>
+                        <a href="role-create.html" class="menu-link @@activeRoleCreate">Create Role</a>
+                        <a href="role-permissions.html" class="menu-link @@activePermissions">Permissions Matrix</a>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <a href="#ticketMenu" class="menu-link @@activeTicketMenu" data-bs-toggle="collapse">
+                        <span class="menu-icon"><i class="fa-solid fa-ticket"></i></span>
+                        <span class="menu-text">Ticket Management</span>
+                        <span class="badge bg-warning">12</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="ticketMenu">
+                        <a href="tickets.html" class="menu-link @@activeTickets">All Tickets</a>
+                        <a href="ticket-create.html" class="menu-link @@activeTicketCreate">Create Ticket</a>
+                    </div>
+                </div>
+
+                <div class="menu-label"><span>Pages</span></div>
+
+                <div class="menu-item">
+                    <a href="profile.html" class="menu-link @@activeProfile">
+                        <span class="menu-icon"><i class="fa-solid fa-user"></i></span>
+                        <span class="menu-text">Profile</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="notifications.html" class="menu-link @@activeNotifications">
+                        <span class="menu-icon"><i class="fa-solid fa-bell"></i></span>
+                        <span class="menu-text">Notifications</span>
+                        <span class="badge bg-danger">12</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="activity-log.html" class="menu-link @@activeActivityLog">
+                        <span class="menu-icon"><i class="fa-solid fa-clock-rotate-left"></i></span>
+                        <span class="menu-text">Activity Log</span>
+                    </a>
+                </div>
+
+                <div class="menu-item">
+                    <a href="#errorPagesMenu" class="menu-link" data-bs-toggle="collapse">
+                        <span class="menu-icon"><i class="fa-solid fa-triangle-exclamation"></i></span>
+                        <span class="menu-text">Error Pages</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="errorPagesMenu">
+                        <a href="401.html" class="menu-link">401 Unauthorized</a>
+                        <a href="404.html" class="menu-link">404 Not Found</a>
+                        <a href="500.html" class="menu-link">500 Server Error</a>
+                        <a href="502.html" class="menu-link">502 Bad Gateway</a>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <a href="blank.html" class="menu-link">
+                        <span class="menu-icon"><i class="fa-solid fa-file"></i></span>
+                        <span class="menu-text">Blank Page</span>
+                    </a>
+                </div>
+
+                <div class="menu-label"><span>Settings</span></div>
+
+                <div class="menu-item">
+                    <a href="#settingsMenu" class="menu-link" data-bs-toggle="collapse">
+                        <span class="menu-icon"><i class="fa-solid fa-gear"></i></span>
+                        <span class="menu-text">Settings</span>
+                        <span class="menu-arrow"><i class="fa-solid fa-chevron-right"></i></span>
+                    </a>
+                    <div class="collapse submenu" id="settingsMenu">
+                        <a href="general-settings.html" class="menu-link @@activeGeneralSettings">General</a>
+                        <a href="profile-settings.html" class="menu-link @@activeProfileSettings">Profile</a>
+                        <a href="security-settings.html" class="menu-link @@activeSecuritySettings">Security</a>
+                        <a href="notification-settings.html" class="menu-link @@activeNotificationSettings">Notifications</a>
+                        <a href="appearance-settings.html" class="menu-link @@activeAppearanceSettings">Appearance</a>
+                        <a href="privacy-settings.html" class="menu-link @@activePrivacySettings">Privacy</a>
+                        <a href="billing-settings.html" class="menu-link @@activeBillingSettings">Billing</a>
+                        <a href="integrations-settings.html" class="menu-link @@activeIntegrationsSettings">Integrations</a>
+                        <a href="system-settings.html" class="menu-link @@activeSystemSettings">System</a>
+                    </div>
+                </div>
+
+                <div class="menu-item">
+                    <a href="invoice.html" class="menu-link @@activeInvoices">
+                        <span class="menu-icon"><i class="fa-solid fa-file-invoice"></i></span>
+                        <span class="menu-text">Invoices</span>
+                    </a>
+                </div>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="#" class="user-card">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="User" class="user-avatar">
+                    <div class="user-info">
+                        <div class="user-name">Alex Johnson</div>
+                        <div class="user-role">Administrator</div>
+                    </div>
+                </a>
+            </div>
+        </aside>
+
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+
+        <!-- MAIN CONTENT -->
+        <div class="main-content">
+            <!-- HEADER -->
+            <header class="header">
+                <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+                    <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </button>
+
+                <div class="header-search">
+                    <span class="search-icon"><svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+                    <input type="text" class="search-input" id="searchInput" placeholder="Search anything...">
+                    <span class="search-shortcut">⌘K</span>
+                </div>
+
+                <div class="header-actions">
+                    <!-- Language Dropdown -->
+                    <div class="dropdown language-dropdown">
+                        <button class="dropdown-toggle" data-bs-toggle="dropdown">
+                            <img src="https://flagcdn.com/w40/us.png" alt="EN" class="flag-icon">
+                            <span class="lang-text">EN</span>
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item active" href="#"><img src="https://flagcdn.com/w40/us.png" alt="EN" class="flag-icon me-2">English</a></li>
+                            <li><a class="dropdown-item" href="#"><img src="https://flagcdn.com/w40/es.png" alt="ES" class="flag-icon me-2">Español</a></li>
+                            <li><a class="dropdown-item" href="#"><img src="https://flagcdn.com/w40/fr.png" alt="FR" class="flag-icon me-2">Français</a></li>
+                            <li><a class="dropdown-item" href="#"><img src="https://flagcdn.com/w40/de.png" alt="DE" class="flag-icon me-2">Deutsch</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Theme Toggle -->
+                    <button class="header-btn" id="themeToggle" aria-label="Toggle theme">
+                        <svg width="20" height="20" fill="none" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </button>
+
+                    <!-- Notifications -->
+                    <div class="dropdown">
+                        <button class="header-btn" data-bs-toggle="dropdown" aria-label="Notifications">
+                            <i class="fa-regular fa-bell"></i>
+                            <span class="notification-dot"></span>
+                        </button>
+                        <div class="dropdown-menu dropdown-menu-end notification-dropdown">
+                            <div class="notification-header">
+                                <h6>Notifications</h6>
+                                <span class="badge bg-primary">4 New</span>
+                            </div>
+                            <div class="notification-list">
+                                <div class="notification-item unread">
+                                    <div class="notification-icon success">
+                                        <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2"/></svg>
+                                    </div>
+                                    <div class="notification-content">
+                                        <div class="title">Order Completed</div>
+                                        <div class="description">Your order #1234 has been delivered</div>
+                                        <div class="time">2 min ago</div>
+                                    </div>
+                                </div>
+                                <div class="notification-item unread">
+                                    <div class="notification-icon info">
+                                        <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" stroke="currentColor" stroke-width="2"/></svg>
+                                    </div>
+                                    <div class="notification-content">
+                                        <div class="title">New User Registered</div>
+                                        <div class="description">Sarah Wilson joined the platform</div>
+                                        <div class="time">15 min ago</div>
+                                    </div>
+                                </div>
+                                <div class="notification-item unread">
+                                    <div class="notification-icon warning">
+                                        <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" stroke="currentColor" stroke-width="2"/></svg>
+                                    </div>
+                                    <div class="notification-content">
+                                        <div class="title">Low Stock Alert</div>
+                                        <div class="description">Product SKU-8892 is running low</div>
+                                        <div class="time">1 hour ago</div>
+                                    </div>
+                                </div>
+                                <div class="notification-item">
+                                    <div class="notification-icon danger">
+                                        <svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2"/></svg>
+                                    </div>
+                                    <div class="notification-content">
+                                        <div class="title">Payment Failed</div>
+                                        <div class="description">Transaction #9821 was declined</div>
+                                        <div class="time">2 hours ago</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="notification-footer">
+                                <a href="#">View all notifications</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- User Menu -->
+                    <div class="dropdown user-menu">
+                        <button class="dropdown-toggle" data-bs-toggle="dropdown">
+                            <div class="user-avatar-wrapper">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="User" class="user-avatar">
+                                <span class="status-indicator"></span>
+                            </div>
+                            <div class="user-info">
+                                <div class="user-name">Alex Johnson</div>
+                                <div class="user-role">Admin</div>
+                            </div>
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="#"><svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" stroke="currentColor" stroke-width="2"/></svg> My Profile</a></li>
+                            <li><a class="dropdown-item" href="#"><svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke="currentColor" stroke-width="2"/></svg> Inbox <span class="badge bg-primary ms-auto">3</span></a></li>
+                            <li><a class="dropdown-item" href="#"><svg width="18" height="18" fill="none" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/><path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" stroke="currentColor" stroke-width="2"/></svg> Settings</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item text-danger" href="#"><svg width="18" height="18" fill="none" viewBox="0 0 24 24"><path d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" stroke="currentColor" stroke-width="2"/></svg> Logout</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </header>
+
+            <!-- CONTENT -->
+            <div class="content-wrapper">
+
+
+<!-- Page Header -->
+<div class="page-header d-flex flex-wrap justify-content-between align-items-center">
+    <div>
+        <h1><i class="fa-solid fa-newspaper me-2 text-primary"></i>AI Article Generator</h1>
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item"><a href="#">AI Tools</a></li>
+                <li class="breadcrumb-item active">Article Generator</li>
+            </ol>
+        </nav>
+    </div>
+    <div class="d-flex gap-2 mt-3 mt-md-0">
+        <button class="btn btn-outline-secondary" id="saveDraftBtn">
+            <i class="fa-solid fa-floppy-disk me-2"></i>
+            Save Draft
+        </button>
+        <button class="btn btn-outline-primary" id="exportBtn">
+            <i class="fa-solid fa-download me-2"></i>
+            Export
+        </button>
+    </div>
+</div>
+
+<!-- Multi-Step Progress -->
+<div class="card mb-4">
+    <div class="card-body">
+        <div class="row align-items-center">
+            <div class="col">
+                <div class="progress-step-container d-flex justify-content-between position-relative">
+                    <!-- Progress Line -->
+                    <div class="progress-line"></div>
+
+                    <!-- Step 1 -->
+                    <div class="progress-step active" data-step="1">
+                        <div class="step-circle">
+                            <i class="fa-solid fa-heading"></i>
+                        </div>
+                        <div class="step-label">Title</div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="progress-step" data-step="2">
+                        <div class="step-circle">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <div class="step-label">Topic</div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="progress-step" data-step="3">
+                        <div class="step-circle">
+                            <i class="fa-solid fa-list"></i>
+                        </div>
+                        <div class="step-label">Outline</div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="progress-step" data-step="4">
+                        <div class="step-circle">
+                            <i class="fa-solid fa-file-lines"></i>
+                        </div>
+                        <div class="step-label">Content</div>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="progress-step" data-step="5">
+                        <div class="step-circle">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <div class="step-label">Review</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Main Content Area -->
+<div class="row g-4 mb-4 mx-auto">
+    <!-- Configuration Sidebar -->
+    <div class="col-lg-3">
+        <div class="card sticky-top" style="top: 20px;">
+            <div class="card-header">
+                <h6 class="card-title mb-0">
+                    <i class="fa-solid fa-sliders me-2"></i>
+                    Configuration
+                </h6>
+            </div>
+            <div class="card-body">
+                <!-- Article Type -->
+                <div class="mb-3">
+                    <label for="articleType" class="form-label">Article Type</label>
+                    <select class="form-select form-select-sm" id="articleType">
+                        <option value="blog">Blog Post</option>
+                        <option value="news">News Article</option>
+                        <option value="tutorial">Tutorial</option>
+                        <option value="review">Product Review</option>
+                        <option value="listicle">Listicle</option>
+                        <option value="how-to">How-To Guide</option>
+                        <option value="case-study">Case Study</option>
+                        <option value="opinion">Opinion Piece</option>
+                    </select>
+                </div>
+
+                <!-- Tone -->
+                <div class="mb-3">
+                    <label for="tone" class="form-label">Tone</label>
+                    <select class="form-select form-select-sm" id="tone">
+                        <option value="professional">Professional</option>
+                        <option value="casual">Casual</option>
+                        <option value="friendly">Friendly</option>
+                        <option value="formal">Formal</option>
+                        <option value="informative">Informative</option>
+                        <option value="persuasive">Persuasive</option>
+                        <option value="conversational">Conversational</option>
+                    </select>
+                </div>
+
+                <!-- Length -->
+                <div class="mb-3">
+                    <label for="articleLength" class="form-label">Target Length</label>
+                    <select class="form-select form-select-sm" id="articleLength">
+                        <option value="short">Short (500-800 words)</option>
+                        <option value="medium">Medium (800-1500 words)</option>
+                        <option value="long">Long (1500-2500 words)</option>
+                        <option value="extended">Extended (2500+ words)</option>
+                    </select>
+                </div>
+
+                <!-- Target Audience -->
+                <div class="mb-3">
+                    <label for="audience" class="form-label">Target Audience</label>
+                    <select class="form-select form-select-sm" id="audience">
+                        <option value="general">General Public</option>
+                        <option value="beginners">Beginners</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="experts">Experts/Professionals</option>
+                        <option value="students">Students</option>
+                        <option value="business">Business Owners</option>
+                    </select>
+                </div>
+
+                <!-- SEO Settings -->
+                <div class="accordion accordion-flush mb-3" id="seoAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#seoSettings">
+                                SEO Settings
+                            </button>
+                        </h2>
+                        <div id="seoSettings" class="accordion-collapse collapse" data-bs-parent="#seoAccordion">
+                            <div class="accordion-body">
+                                <div class="mb-3">
+                                    <label for="keywords" class="form-label">Keywords</label>
+                                    <input type="text" class="form-control form-control-sm" id="keywords" placeholder="keyword1, keyword2">
+                                    <div class="form-text small">Comma-separated</div>
+                                </div>
+                                <div class="mb-3">
+                                    <div class="form-check form-switch">
+                                        <input class="form-check-input" type="checkbox" id="seoOptimized" checked>
+                                        <label class="form-check-label small" for="seoOptimized">SEO Optimized</label>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <div class="form-check form-switch">
+                                        <input class="form-check-input" type="checkbox" id="includeMetaDesc" checked>
+                                        <label class="form-check-label small" for="includeMetaDesc">Meta Description</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="border-top pt-3">
+                    <h6 class="small text-muted mb-2">Current Progress</h6>
+                    <div class="mb-2 d-flex justify-content-between small">
+                        <span>Step:</span>
+                        <strong><span id="currentStep">1</span>/5</strong>
+                    </div>
+                    <div class="mb-2 d-flex justify-content-between small">
+                        <span>Est. Words:</span>
+                        <strong id="estimatedWords">800</strong>
+                    </div>
+                    <div class="mb-2 d-flex justify-content-between small">
+                        <span>Est. Time:</span>
+                        <strong id="estimatedTime">2 min</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Workspace -->
+    <div class="col-lg-9">
+        <!-- Step 1: Title Generation -->
+        <div class="step-content active" id="step1">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">
+                        <i class="fa-solid fa-heading me-2 text-primary"></i>
+                        Step 1: Generate Title Ideas
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <div class="mb-4">
+                        <label for="titleKeyword" class="form-label">What's your article about?</label>
+                        <input type="text" class="form-control" id="titleKeyword" placeholder="E.g., artificial intelligence in healthcare">
+                        <div class="form-text">Enter the main topic or keywords for your article</div>
+                    </div>
+
+                    <button class="btn btn-primary mb-4" id="generateTitlesBtn">
+                        <i class="fa-solid fa-sparkles me-2"></i>
+                        Generate Title Ideas
+                    </button>
+
+                    <!-- Title Suggestions -->
+                    <div class="d-none" id="titleSuggestions">
+                        <h6 class="mb-3">Select a title or edit one:</h6>
+                        <div class="list-group mb-3">
+                            <div class="list-group-item">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="selectedTitle" id="title1" value="title1">
+                                    <label class="form-check-label flex-grow-1" for="title1">
+                                        <strong>How Artificial Intelligence is Revolutionizing Healthcare in 2024</strong>
+                                        <div class="small text-muted mt-1">Informative, SEO-friendly</div>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="list-group-item">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="selectedTitle" id="title2" value="title2">
+                                    <label class="form-check-label flex-grow-1" for="title2">
+                                        <strong>10 Ways AI is Transforming Patient Care and Medical Diagnosis</strong>
+                                        <div class="small text-muted mt-1">Listicle format, engaging</div>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="list-group-item">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="selectedTitle" id="title3" value="title3">
+                                    <label class="form-check-label flex-grow-1" for="title3">
+                                        <strong>The Future of Healthcare: AI-Powered Medical Solutions</strong>
+                                        <div class="small text-muted mt-1">Forward-looking, professional</div>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="list-group-item">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="selectedTitle" id="title4" value="title4">
+                                    <label class="form-check-label flex-grow-1" for="title4">
+                                        <strong>AI in Healthcare: A Complete Guide for Medical Professionals</strong>
+                                        <div class="small text-muted mt-1">Comprehensive, authoritative</div>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="list-group-item">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="radio" name="selectedTitle" id="title5" value="title5">
+                                    <label class="form-check-label flex-grow-1" for="title5">
+                                        <strong>Breaking Down AI Technology in Modern Healthcare Systems</strong>
+                                        <div class="small text-muted mt-1">Educational, detailed</div>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Custom Title -->
+                        <div class="mb-3">
+                            <label for="customTitle" class="form-label">Or enter your own title:</label>
+                            <input type="text" class="form-control" id="customTitle" placeholder="Enter custom title...">
+                        </div>
+
+                        <button class="btn btn-success" id="confirmTitleBtn">
+                            Confirm & Continue to Topics
+                            <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 2: Topic Ideation -->
+        <div class="step-content" id="step2">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">
+                        <i class="fa-solid fa-lightbulb me-2 text-primary"></i>
+                        Step 2: Topic Ideation & Research
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <div class="alert alert-info">
+                        <strong>Selected Title:</strong>
+                        <div id="selectedTitleDisplay" class="mt-1">How Artificial Intelligence is Revolutionizing Healthcare in 2024</div>
+                    </div>
+
+                    <button class="btn btn-primary mb-4" id="generateTopicsBtn">
+                        <i class="fa-solid fa-sparkles me-2"></i>
+                        Generate Topic Ideas
+                    </button>
+
+                    <!-- Topic Suggestions -->
+                    <div class="d-none" id="topicSuggestions">
+                        <h6 class="mb-3">Select topics to cover (choose at least 3):</h6>
+
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-6">
+                                <div class="card border">
+                                    <div class="card-body">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="topic1" checked>
+                                            <label class="form-check-label" for="topic1">
+                                                <strong>AI-Powered Diagnostics</strong>
+                                            </label>
+                                        </div>
+                                        <p class="small text-muted mt-2 mb-0">Machine learning algorithms for early disease detection and accurate diagnosis</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card border">
+                                    <div class="card-body">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="topic2" checked>
+                                            <label class="form-check-label" for="topic2">
+                                                <strong>Personalized Treatment Plans</strong>
+                                            </label>
+                                        </div>
+                                        <p class="small text-muted mt-2 mb-0">Using AI to create customized treatment strategies based on patient data</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card border">
+                                    <div class="card-body">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="topic3" checked>
+                                            <label class="form-check-label" for="topic3">
+                                                <strong>Virtual Health Assistants</strong>
+                                            </label>
+                                        </div>
+                                        <p class="small text-muted mt-2 mb-0">AI chatbots and virtual nurses for patient support and monitoring</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card border">
+                                    <div class="card-body">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="topic4">
+                                            <label class="form-check-label" for="topic4">
+                                                <strong>Medical Imaging Analysis</strong>
+                                            </label>
+                                        </div>
+                                        <p class="small text-muted mt-2 mb-0">Computer vision for analyzing X-rays, MRIs, and CT scans</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card border">
+                                    <div class="card-body">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="topic5">
+                                            <label class="form-check-label" for="topic5">
+                                                <strong>Drug Discovery & Development</strong>
+                                            </label>
+                                        </div>
+                                        <p class="small text-muted mt-2 mb-0">Accelerating pharmaceutical research with AI algorithms</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card border">
+                                    <div class="card-body">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="topic6">
+                                            <label class="form-check-label" for="topic6">
+                                                <strong>Predictive Healthcare Analytics</strong>
+                                            </label>
+                                        </div>
+                                        <p class="small text-muted mt-2 mb-0">Using data to predict health outcomes and prevent diseases</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-success" id="confirmTopicsBtn">
+                            Confirm Topics & Create Outline
+                            <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 3: Outline Creation -->
+        <div class="step-content" id="step3">
+            <div class="card">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <h5 class="card-title mb-0">
+                        <i class="fa-solid fa-list me-2 text-primary"></i>
+                        Step 3: Article Outline
+                    </h5>
+                    <button class="btn btn-sm btn-outline-primary" id="regenerateOutlineBtn">
+                        <i class="fa-solid fa-rotate me-1"></i>
+                        Regenerate
+                    </button>
+                </div>
+                <div class="card-body">
+                    <div class="alert alert-success">
+                        AI has generated a structured outline based on your selections. You can edit or rearrange sections.
+                    </div>
+
+                    <div class="outline-container" id="outlineContainer">
+                        <!-- Introduction -->
+                        <div class="outline-section card mb-3">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <h6 class="mb-0">
+                                        <i class="fa-solid fa-grip-vertical text-muted me-2"></i>
+                                        Introduction
+                                    </h6>
+                                    <div class="btn-group btn-group-sm">
+                                        <button class="btn btn-outline-secondary" title="Edit">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <ul class="small text-muted mb-0">
+                                    <li>Brief overview of AI in healthcare</li>
+                                    <li>Why this topic matters now</li>
+                                    <li>What readers will learn</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Main Topics -->
+                        <div class="outline-section card mb-3">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <h6 class="mb-0">
+                                        <i class="fa-solid fa-grip-vertical text-muted me-2"></i>
+                                        AI-Powered Diagnostics
+                                    </h6>
+                                    <div class="btn-group btn-group-sm">
+                                        <button class="btn btn-outline-secondary" title="Edit">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+                                        <button class="btn btn-outline-danger" title="Remove">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <ul class="small text-muted mb-0">
+                                    <li>How AI improves diagnostic accuracy</li>
+                                    <li>Real-world examples and case studies</li>
+                                    <li>Benefits for patients and healthcare providers</li>
+                                    <li>Current limitations and challenges</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="outline-section card mb-3">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <h6 class="mb-0">
+                                        <i class="fa-solid fa-grip-vertical text-muted me-2"></i>
+                                        Personalized Treatment Plans
+                                    </h6>
+                                    <div class="btn-group btn-group-sm">
+                                        <button class="btn btn-outline-secondary" title="Edit">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+                                        <button class="btn btn-outline-danger" title="Remove">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <ul class="small text-muted mb-0">
+                                    <li>The concept of precision medicine</li>
+                                    <li>AI algorithms for treatment optimization</li>
+                                    <li>Success stories and outcomes</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="outline-section card mb-3">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <h6 class="mb-0">
+                                        <i class="fa-solid fa-grip-vertical text-muted me-2"></i>
+                                        Virtual Health Assistants
+                                    </h6>
+                                    <div class="btn-group btn-group-sm">
+                                        <button class="btn btn-outline-secondary" title="Edit">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+                                        <button class="btn btn-outline-danger" title="Remove">
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <ul class="small text-muted mb-0">
+                                    <li>Types of virtual health assistants</li>
+                                    <li>24/7 patient support capabilities</li>
+                                    <li>Integration with existing healthcare systems</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Conclusion -->
+                        <div class="outline-section card mb-3">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <h6 class="mb-0">
+                                        <i class="fa-solid fa-grip-vertical text-muted me-2"></i>
+                                        Conclusion
+                                    </h6>
+                                    <div class="btn-group btn-group-sm">
+                                        <button class="btn btn-outline-secondary" title="Edit">
+                                            <i class="fa-solid fa-pen"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <ul class="small text-muted mb-0">
+                                    <li>Recap of key points</li>
+                                    <li>Future outlook for AI in healthcare</li>
+                                    <li>Call to action</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-success mt-3" id="confirmOutlineBtn">
+                        Approve Outline & Generate Content
+                        <i class="fa-solid fa-arrow-right ms-2"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 4: Content Generation -->
+        <div class="step-content" id="step4">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">
+                        <i class="fa-solid fa-file-lines me-2 text-primary"></i>
+                        Step 4: Generate Full Content
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <div class="text-center mb-4">
+                        <p>AI is ready to write your complete article based on the outline.</p>
+                        <button class="btn btn-primary btn-lg" id="generateContentBtn">
+                            <i class="fa-solid fa-sparkles me-2"></i>
+                            Generate Full Article
+                        </button>
+                    </div>
+
+                    <!-- Loading State -->
+                    <div class="text-center d-none" id="contentLoadingIndicator">
+                        <div class="spinner-border text-primary mb-3" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <h6>AI is writing your article...</h6>
+                        <div class="progress mt-3 mb-3">
+                            <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" style="width: 0%" id="contentProgressBar"></div>
+                        </div>
+                        <p class="text-muted small" id="contentProgressText">Analyzing outline...</p>
+                    </div>
+
+                    <!-- Generated Content Editor -->
+                    <div class="d-none" id="contentEditor">
+                        <div class="mb-3">
+                            <div class="border rounded p-4" id="articleContent" style="min-height: 600px; max-height: 800px; overflow-y: auto;" contenteditable="true">
+                                <!-- Generated content will appear here -->
+                            </div>
+                        </div>
+
+                        <!-- Word Count -->
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="text-muted small">
+                                <i class="fa-solid fa-file-word me-1"></i>
+                                Word Count: <strong id="wordCount">0</strong> |
+                                Character Count: <strong id="charCount">0</strong>
+                            </span>
+                            <div>
+                                <button class="btn btn-sm btn-outline-secondary" id="regenerateContentBtn">
+                                    <i class="fa-solid fa-rotate me-1"></i>
+                                    Regenerate
+                                </button>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-success" id="proceedToReviewBtn">
+                            Proceed to Review
+                            <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 5: Review & Export -->
+        <div class="step-content" id="step5">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">
+                        <i class="fa-solid fa-check me-2 text-success"></i>
+                        Step 5: Review & Export
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <div class="alert alert-success">
+                        <i class="fa-solid fa-circle-check me-2"></i>
+                        Your article is complete! Review the final version below.
+                    </div>
+
+                    <!-- Final Article Preview -->
+                    <div class="card mb-4">
+                        <div class="card-body" id="finalArticlePreview">
+                            <h2 class="mb-4">How Artificial Intelligence is Revolutionizing Healthcare in 2024</h2>
+                            <p class="lead">The integration of artificial intelligence in healthcare is transforming patient care, diagnosis, and treatment in unprecedented ways...</p>
+                            <!-- Full article content would be here -->
+                        </div>
+                    </div>
+
+                    <!-- SEO Analysis -->
+                    <div class="card mb-4">
+                        <div class="card-header">
+                            <h6 class="mb-0">
+                                <i class="fa-solid fa-magnifying-glass-chart me-2"></i>
+                                SEO Analysis
+                            </h6>
+                        </div>
+                        <div class="card-body">
+                            <div class="row g-3">
+                                <div class="col-md-3">
+                                    <div class="text-center">
+                                        <div class="h4 mb-0 text-success">85/100</div>
+                                        <div class="small text-muted">SEO Score</div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="text-center">
+                                        <div class="h4 mb-0 text-info">7 min</div>
+                                        <div class="small text-muted">Read Time</div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="text-center">
+                                        <div class="h4 mb-0 text-primary">12</div>
+                                        <div class="small text-muted">Headings</div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="text-center">
+                                        <div class="h4 mb-0 text-warning">1,850</div>
+                                        <div class="small text-muted">Words</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Export Options -->
+                    <div class="card">
+                        <div class="card-header">
+                            <h6 class="mb-0">
+                                <i class="fa-solid fa-download me-2"></i>
+                                Export Options
+                            </h6>
+                        </div>
+                        <div class="card-body">
+                            <div class="row g-2">
+                                <div class="col-md-3">
+                                    <button class="btn btn-outline-primary w-100">
+                                        <i class="fa-solid fa-file-word me-2"></i>
+                                        Word (.docx)
+                                    </button>
+                                </div>
+                                <div class="col-md-3">
+                                    <button class="btn btn-outline-success w-100">
+                                        <i class="fa-solid fa-file-pdf me-2"></i>
+                                        PDF
+                                    </button>
+                                </div>
+                                <div class="col-md-3">
+                                    <button class="btn btn-outline-info w-100">
+                                        <i class="fa-solid fa-file-code me-2"></i>
+                                        HTML
+                                    </button>
+                                </div>
+                                <div class="col-md-3">
+                                    <button class="btn btn-outline-secondary w-100">
+                                        <i class="fa-solid fa-file-lines me-2"></i>
+                                        Markdown
+                                    </button>
+                                </div>
+                            </div>
+
+                            <hr class="my-3">
+
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-success">
+                                    <i class="fa-solid fa-copy me-2"></i>
+                                    Copy to Clipboard
+                                </button>
+                                <button class="btn btn-primary">
+                                    <i class="fa-solid fa-share-nodes me-2"></i>
+                                    Share Article
+                                </button>
+                                <button class="btn btn-outline-primary">
+                                    <i class="fa-solid fa-rotate me-2"></i>
+                                    Start New Article
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+/* Progress Steps */
+.progress-step-container {
+    position: relative;
+    padding: 20px 0;
+}
+
+.progress-line {
+    position: absolute;
+    top: 35px;
+    left: 10%;
+    right: 10%;
+    height: 2px;
+    background: #dee2e6;
+    z-index: 1;
+}
+
+.progress-step {
+    position: relative;
+    text-align: center;
+    z-index: 2;
+    flex: 1;
+}
+
+.step-circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid #dee2e6;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: #6c757d;
+    margin-bottom: 8px;
+    transition: all 0.3s ease;
+}
+
+.progress-step.active .step-circle {
+    background: var(--bs-primary);
+    border-color: var(--bs-primary);
+    color: white;
+}
+
+.progress-step.completed .step-circle {
+    background: var(--bs-success);
+    border-color: var(--bs-success);
+    color: white;
+}
+
+.step-label {
+    font-size: 0.875rem;
+    color: #6c757d;
+    font-weight: 500;
+}
+
+.progress-step.active .step-label {
+    color: var(--bs-primary);
+    font-weight: 600;
+}
+
+/* Step Content */
+.step-content {
+    display: none;
+}
+
+.step-content.active {
+    display: block;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Outline Sections */
+.outline-section {
+    cursor: move;
+    transition: all 0.2s ease;
+}
+
+.outline-section:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Content Editor */
+#articleContent {
+    font-family: Georgia, serif;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+#articleContent:focus {
+    outline: 2px solid var(--bs-primary);
+    outline-offset: 2px;
+}
+</style>
+
+<script>
+let currentStep = 1;
+
+// Step Navigation
+function goToStep(step) {
+    // Hide all steps
+    document.querySelectorAll('.step-content').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.progress-step').forEach(el => {
+        el.classList.remove('active');
+        if (parseInt(el.dataset.step) < step) {
+            el.classList.add('completed');
+        } else {
+            el.classList.remove('completed');
+        }
+    });
+
+    // Show current step
+    document.getElementById(`step${step}`).classList.add('active');
+    document.querySelector(`[data-step="${step}"]`).classList.add('active');
+
+    currentStep = step;
+    document.getElementById('currentStep').textContent = step;
+
+    // Scroll to top
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// Step 1: Title Generation
+document.getElementById('generateTitlesBtn').addEventListener('click', function() {
+    document.getElementById('titleSuggestions').classList.remove('d-none');
+});
+
+document.getElementById('confirmTitleBtn').addEventListener('click', function() {
+    goToStep(2);
+});
+
+// Step 2: Topics
+document.getElementById('generateTopicsBtn').addEventListener('click', function() {
+    document.getElementById('topicSuggestions').classList.remove('d-none');
+});
+
+document.getElementById('confirmTopicsBtn').addEventListener('click', function() {
+    goToStep(3);
+});
+
+// Step 3: Outline
+document.getElementById('confirmOutlineBtn').addEventListener('click', function() {
+    goToStep(4);
+});
+
+// Step 4: Content Generation
+document.getElementById('generateContentBtn').addEventListener('click', function() {
+    const loadingIndicator = document.getElementById('contentLoadingIndicator');
+    const contentEditor = document.getElementById('contentEditor');
+    const progressBar = document.getElementById('contentProgressBar');
+    const progressText = document.getElementById('contentProgressText');
+
+    loadingIndicator.classList.remove('d-none');
+
+    const stages = [
+        'Analyzing outline...',
+        'Writing introduction...',
+        'Generating main content...',
+        'Adding examples and details...',
+        'Writing conclusion...',
+        'Finalizing article...'
+    ];
+
+    let progress = 0;
+    let stageIndex = 0;
+
+    const interval = setInterval(() => {
+        progress += 3;
+        progressBar.style.width = progress + '%';
+
+        if (progress % 20 === 0 && stageIndex < stages.length) {
+            progressText.textContent = stages[stageIndex];
+            stageIndex++;
+        }
+
+        if (progress >= 100) {
+            clearInterval(interval);
+            setTimeout(() => {
+                loadingIndicator.classList.add('d-none');
+                contentEditor.classList.remove('d-none');
+
+                // Add sample content
+                document.getElementById('articleContent').innerHTML = `
+                    <h2>Introduction</h2>
+                    <p>Artificial Intelligence (AI) has emerged as one of the most transformative technologies in modern healthcare, fundamentally changing how medical professionals diagnose, treat, and care for patients. In 2024, we're witnessing an unprecedented integration of AI systems across healthcare facilities worldwide, bringing both remarkable opportunities and important challenges that reshape the medical landscape.</p>
+
+                    <h3>AI-Powered Diagnostics</h3>
+                    <p>One of the most significant impacts of AI in healthcare is in the field of medical diagnostics. Machine learning algorithms can now analyze medical images, lab results, and patient data with remarkable accuracy, often detecting patterns that human practitioners might miss...</p>
+
+                    <p>This is a demo of the generated content. The full article would continue here with all sections from the outline.</p>
+                `;
+
+                updateWordCount();
+            }, 500);
+        }
+    }, 100);
+});
+
+function updateWordCount() {
+    const content = document.getElementById('articleContent').innerText;
+    const words = content.trim().split(/\s+/).length;
+    const chars = content.length;
+
+    document.getElementById('wordCount').textContent = words;
+    document.getElementById('charCount').textContent = chars;
+}
+
+document.getElementById('proceedToReviewBtn').addEventListener('click', function() {
+    goToStep(5);
+});
+
+// Initialize
+goToStep(1);
+</script>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container"></div>
+
+    <script src="vendor/jquery/jquery-3.7.1.min.js"></script>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+
+    <!-- SweetAlert2 -->
+    <script src="vendor/sweetalert2/sweetalert2.all.min.js"></script>
+
+    <!-- Notify.js -->
+    <script src="vendor/notify/notify.min.js"></script>
+
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+
+
+</body>
+</html>
+
